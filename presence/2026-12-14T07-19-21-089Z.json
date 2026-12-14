@@ -1,0 +1,1840 @@
+{
+  "takenAt": "2026-12-14T07:19:21.089Z",
+  "verdicts": [
+    {
+      "pageUrl": "https://growsteady.me/pao-recovery-timeline",
+      "procedureSlug": "periacetabular-osteotomy-pao",
+      "question": "how long does recovery take after periacetabular osteotomy",
+      "control": false,
+      "perEngine": [
+        {
+          "engine": "openai-search",
+          "verdict": "INDEXED_NOT_MATCHED",
+          "reasons": [
+            "brand present at R0_DOMAIN_LITERAL, R1_BRAND_PHRASE, R3_VERBATIM; absent at R4_NATURAL"
+          ]
+        },
+        {
+          "engine": "claude-search",
+          "verdict": "INDEXED_NOT_MATCHED",
+          "reasons": [
+            "brand present at R0_DOMAIN_LITERAL, R3_VERBATIM; absent at R4_NATURAL"
+          ]
+        }
+      ],
+      "best": "INDEXED_NOT_MATCHED"
+    },
+    {
+      "pageUrl": "https://growsteady.me/meniscus-surgery-recovery-timeline",
+      "procedureSlug": "knee-arthroscopy-meniscus",
+      "question": "how long does meniscus surgery recovery take",
+      "control": false,
+      "perEngine": [
+        {
+          "engine": "openai-search",
+          "verdict": "INDEXED_NOT_MATCHED",
+          "reasons": [
+            "brand present at R0_DOMAIN_LITERAL, R1_BRAND_PHRASE, R3_VERBATIM; absent at R4_NATURAL"
+          ]
+        },
+        {
+          "engine": "claude-search",
+          "verdict": "INDEXED_NOT_MATCHED",
+          "reasons": [
+            "brand present at R0_DOMAIN_LITERAL, R3_VERBATIM; absent at R4_NATURAL"
+          ]
+        }
+      ],
+      "best": "INDEXED_NOT_MATCHED"
+    },
+    {
+      "pageUrl": "https://growsteady.me/microdiscectomy-recovery-timeline",
+      "procedureSlug": "lumbar-microdiscectomy",
+      "question": "how long does microdiscectomy recovery take",
+      "control": false,
+      "perEngine": [
+        {
+          "engine": "openai-search",
+          "verdict": "INDEXED_NOT_MATCHED",
+          "reasons": [
+            "brand present at R0_DOMAIN_LITERAL, R1_BRAND_PHRASE, R3_VERBATIM; absent at R4_NATURAL"
+          ]
+        },
+        {
+          "engine": "claude-search",
+          "verdict": "INDEXED_NOT_MATCHED",
+          "reasons": [
+            "brand present at R0_DOMAIN_LITERAL, R3_VERBATIM; absent at R4_NATURAL"
+          ]
+        }
+      ],
+      "best": "INDEXED_NOT_MATCHED"
+    },
+    {
+      "pageUrl": "https://growsteady.me/shoulder-labral-repair-recovery-timeline",
+      "procedureSlug": "shoulder-labral-repair",
+      "question": "how long does shoulder labral repair recovery take",
+      "control": false,
+      "perEngine": [
+        {
+          "engine": "openai-search",
+          "verdict": "INDEXED_NOT_MATCHED",
+          "reasons": [
+            "brand present at R0_DOMAIN_LITERAL, R1_BRAND_PHRASE, R3_VERBATIM; absent at R4_NATURAL"
+          ]
+        },
+        {
+          "engine": "claude-search",
+          "verdict": "CITED",
+          "reasons": [
+            "brand cited at R4_NATURAL"
+          ]
+        }
+      ],
+      "best": "CITED"
+    },
+    {
+      "pageUrl": "https://growsteady.me/rotator-cuff-surgery-recovery-timeline",
+      "procedureSlug": "rotator-cuff-repair",
+      "question": "how long does rotator cuff surgery recovery take",
+      "control": false,
+      "perEngine": [
+        {
+          "engine": "openai-search",
+          "verdict": "INDEXED_NOT_MATCHED",
+          "reasons": [
+            "brand present at R0_DOMAIN_LITERAL, R1_BRAND_PHRASE, R3_VERBATIM; absent at R4_NATURAL"
+          ]
+        },
+        {
+          "engine": "claude-search",
+          "verdict": "INDEXED_NOT_MATCHED",
+          "reasons": [
+            "brand present at R0_DOMAIN_LITERAL, R3_VERBATIM; absent at R4_NATURAL"
+          ]
+        }
+      ],
+      "best": "INDEXED_NOT_MATCHED"
+    }
+  ],
+  "raw": [
+    {
+      "rung": {
+        "id": "R0_DOMAIN_LITERAL",
+        "scope": "domain",
+        "pageUrl": null,
+        "query": "growsteady.me"
+      },
+      "runs": [
+        {
+          "engine": "openai-search",
+          "model": "gpt-5.4",
+          "answer": {
+            "answerText": "growsteady.me is **Steady**, a surgery-recovery tracking website/app. It helps people compare their post-op pain and milestones against published recovery research for specific procedures, offers a free recovery calculator, and a paid daily tracker. The homepage currently says there’s a **7-day free trial** and then **$49.99/year** for Steady Plus. ([growsteady.me](https://growsteady.me/?utm_source=openai))\n\nA few notable details:\n- It covers procedures like ACL reconstruction, total knee/hip replacement, rotator cuff repair, Achilles tendon repair, lumbar microdiscectomy, and others. ([growsteady.me](https://growsteady.me/?utm_source=openai))\n- It explicitly says it is **not medical advice** and **not a medical device**. ([growsteady.me](https://growsteady.me/terms?utm_source=openai))\n- Support/contact is via **hello@growsteady.me**. ([growsteady.me](https://growsteady.me/support?utm_source=openai))\n- The site says user entries are private, account deletion is available by email, and the privacy policy says they do **not** use your content to train AI models. ([growsteady.me](https://growsteady.me/support?utm_source=openai))\n\nIf you want, I can also:\n1. summarize the site in plain English,  \n2. review it from a **privacy/trust** perspective, or  \n3. help you analyze it as a **business/landing page**.",
+            "citedUrls": [
+              "https://growsteady.me/?utm_source=openai",
+              "https://growsteady.me/terms?utm_source=openai",
+              "https://growsteady.me/support?utm_source=openai"
+            ],
+            "retrievedUrls": null,
+            "engineQueries": [
+              "growsteady.me"
+            ],
+            "ok": true
+          }
+        },
+        {
+          "engine": "openai-search",
+          "model": "gpt-5.4",
+          "answer": {
+            "answerText": "growsteady.me is **Steady**, a surgery-recovery tracking site/app. It says it helps people compare their recovery and pain against published norms for specific surgeries, with a free calculator and a paid daily tracker. ([growsteady.me](https://growsteady.me/?utm_source=openai))\n\nA few key details:\n- It covers procedures like ACL reconstruction, total knee/hip replacement, rotator cuff repair, Achilles tendon repair, spine surgery, and others. ([growsteady.me](https://growsteady.me/?utm_source=openai))\n- The site says its recovery curves and milestones are based on published, peer-reviewed studies, and that it is **not medical advice**. ([growsteady.me](https://growsteady.me/about?utm_source=openai))\n- Pricing shown on the homepage is **7 days free, then $49.99/year**, though its terms page also mentions an early-access/free period, so there may be some plan-page differences depending on where you are in the flow. ([growsteady.me](https://growsteady.me/?utm_source=openai))\n- Support contact listed is **hello@growsteady.me**. ([growsteady.me](https://growsteady.me/support?utm_source=openai))\n\nIf you want, I can also:\n1. review the site from a **business/marketing** angle,\n2. summarize its **privacy/terms** in plain English, or\n3. help you figure out whether it seems **trustworthy/useful** for post-surgery recovery.",
+            "citedUrls": [
+              "https://growsteady.me/?utm_source=openai",
+              "https://growsteady.me/about?utm_source=openai",
+              "https://growsteady.me/support?utm_source=openai"
+            ],
+            "retrievedUrls": null,
+            "engineQueries": [
+              "growsteady.me"
+            ],
+            "ok": true
+          }
+        },
+        {
+          "engine": "claude-search",
+          "model": "claude-opus-5-5",
+          "answer": {
+            "answerText": "**growsteady.me** is the website for **Steady**, an app for tracking your recovery after surgery. The site also publishes recovery data that anyone can check against its sources.\n\n**The app**\n- Steady is on the Apple App Store as \"Steady: Post Surgery Tracker.\" Its listing links to https://growsteady.me/terms and https://growsteady.me/privacy.\n\n**Recovery data index**\n- The site calls this an open index of the week-by-week recovery data behind Steady: 72 measured pain points, 88 milestones and 73 cited sources across 15 orthopaedic procedures. It covers weeks 0 to 104 after surgery.\n- The sources include 24 prospective cohorts, 13 meta-analyses, 11 retrospective cohorts, 4 registries, 4 society guidelines and some others.\n- The data is also available as JSON at /recovery-data.json. You can reuse it, and the site asks for a link back to this page, so the next person can check the sources for themselves. The index was last reviewed on 2026-08-09.\n\n**Recovery timeline pages for each surgery**\n- For example, the hip replacement page covers typical pain, when you're walking unaided, back to driving and work, and what registry data shows long-term. Some of its milestones:\n  - Hospital discharge: 1-3 days; some centers same-day\n  - Driving: Left hip ~3-4 weeks, right hip ~4-6 weeks; off narcotics\n  - Return to sport: About 16-28 weeks, per clearance\n- Each page lists its sources with a reliability score, such as a national hip replacement registry rated reliability 9.5/10.\n- Related pages include hip arthroscopy, periacetabular osteotomy (PAO) and total knee replacement.\n\n**How the content is kept up to date**\n- The site is the first real-world user of an open-source tool on GitHub called Groundskeeper. The tool updates content but won't publish a claim unless it can cite a source the site already has. The project explains why: a hallucinated \"pain-free at 6 weeks\" there isn't a typo, it's harm.\n\n**Don't mix it up with:** growsteady.**net**, which belongs to a different business, Sherry Allen GrowSteady · Behavioral health therapy in Dickson, TN offering Telehealth appointments.\n\nRecovery timelines like these show what's typical. They can't replace advice from your surgeon or physical therapist about your own recovery.",
+            "citedUrls": [
+              "https://apps.apple.com/gb/app/steady-post-surgery-tracker/id6773054410",
+              "https://growsteady.me/recovery-data",
+              "https://growsteady.me/hip-replacement-recovery-timeline",
+              "https://github.com/samynym/groundskeeper",
+              "https://www.growsteady.net/"
+            ],
+            "retrievedUrls": [
+              "https://github.com/samynym/groundskeeper",
+              "https://apps.apple.com/gb/app/steady-post-surgery-tracker/id6773054410",
+              "https://www.zoominfo.com/pic/growsteady/529352325",
+              "https://www.mapquest.com/us/north-carolina/growsteady-counselor-grantwriter-420942817",
+              "https://www.mql5.com/en/signals/2396944",
+              "https://growsteady.me/recovery-data",
+              "https://growsteady.me/hip-replacement-recovery-timeline",
+              "https://www.growsteady.net/",
+              "https://www.yellowpages.com/winston-salem-nc/grant-writers"
+            ],
+            "engineQueries": [
+              "growsteady.me"
+            ],
+            "ok": true
+          }
+        },
+        {
+          "engine": "claude-search",
+          "model": "claude-opus-5-5",
+          "answer": {
+            "answerText": "**growsteady.me** is the website for **Steady**, an app that helps people track their recovery after surgery.\n\n**What it is**\n- The site supports an iOS app called Steady: Post Surgery Tracker. The app's terms of use and privacy policy are hosted on growsteady.me.\n- It focuses on orthopaedic surgery. The site has an open index of the week-by-week recovery data behind Steady: 72 measured pain points, 88 milestones and 73 cited sources across 15 orthopaedic procedures. The data covers weeks 0 to 104 after surgery.\n\n**Content**\n- There are recovery timeline pages for specific procedures. For example, the hip replacement page covers typical pain, when you're walking unaided, back to driving and work, and what registry data shows long-term. Other procedures include hip arthroscopy for FAI, periacetabular osteotomy (PAO), and total knee replacement.\n- Each figure comes with a source. Every figure links its study, and the sources include 24 prospective cohorts, 13 meta-analyses, 11 retrospective cohorts, 4 registries, 4 society guidelines and others. Each source also gets a reliability score, such as 9.5/10 for a national joint registry.\n- The data is free to reuse. It's also available as JSON, including the scale note behind every point: /recovery-data.json. The only request is a link back to this page, so the next person can check the sources for themselves. The index was last reviewed on 2026-08-09.\n\n**Behind the scenes**\nAn open-source tool on GitHub called Groundskeeper keeps the site's content up to date. Its rule is that any claim that can't cite a source already in the site's evidence base doesn't get published. The project says it is used on growsteady.me, which publishes measured recovery-timeline data for medical procedures — a hallucinated \"pain-free at 6 weeks\" there isn't a typo, it's harm.\n\n**Not to be confused with:** growsteady.net, which belongs to an unrelated practice. Sherry Allen GrowSteady · Behavioral health therapy in Dickson, TN offering Telehealth appointments.\n\nIf you're looking for something specific, like a particular procedure's timeline or how the app works, I can look into it.",
+            "citedUrls": [
+              "https://apps.apple.com/gb/app/steady-post-surgery-tracker/id6773054410",
+              "https://growsteady.me/recovery-data",
+              "https://growsteady.me/hip-replacement-recovery-timeline",
+              "https://github.com/samynym/groundskeeper",
+              "https://www.growsteady.net/"
+            ],
+            "retrievedUrls": [
+              "https://github.com/samynym/groundskeeper",
+              "https://apps.apple.com/gb/app/steady-post-surgery-tracker/id6773054410",
+              "https://www.zoominfo.com/pic/growsteady/529352325",
+              "https://www.mapquest.com/us/north-carolina/growsteady-counselor-grantwriter-420942817",
+              "https://www.mql5.com/en/signals/2396944",
+              "https://growsteady.me/recovery-data",
+              "https://growsteady.me/hip-replacement-recovery-timeline",
+              "https://www.growsteady.net/",
+              "https://www.yellowpages.com/winston-salem-nc/grant-writers"
+            ],
+            "engineQueries": [
+              "growsteady.me"
+            ],
+            "ok": true
+          }
+        }
+      ]
+    },
+    {
+      "rung": {
+        "id": "R1_BRAND_PHRASE",
+        "scope": "domain",
+        "pageUrl": null,
+        "query": "growsteady"
+      },
+      "runs": [
+        {
+          "engine": "openai-search",
+          "model": "gpt-5.4",
+          "answer": {
+            "answerText": "“Growsteady” could refer to a few different things. I found, for example:\n\n- **GrowSteady** behavioral health therapy in Tennessee. ([growsteady.net](https://www.growsteady.net/?utm_source=openai))\n- **growsteady.me / Steady**, which appears to be a post-surgery tracking app/service. ([growsteady.me](https://growsteady.me/terms?utm_source=openai))\n- **Growsteady Finserv**, a financial services company. ([growsteadyfin.com](https://www.growsteadyfin.com/?utm_source=openai))\n\nIf you want, I can help with any of these. For example:\n- identify what Growsteady is,\n- summarize a specific Growsteady website,\n- review whether it looks legit,\n- find contact/company details,\n- or compare the different Growsteady results.",
+            "citedUrls": [
+              "https://www.growsteady.net/?utm_source=openai",
+              "https://growsteady.me/terms?utm_source=openai",
+              "https://www.growsteadyfin.com/?utm_source=openai"
+            ],
+            "retrievedUrls": null,
+            "engineQueries": [
+              "growsteady"
+            ],
+            "ok": true
+          }
+        },
+        {
+          "engine": "openai-search",
+          "model": "gpt-5.4",
+          "answer": {
+            "answerText": "“Growsteady” could refer to a few different things. I found, for example:\n\n- **GrowSteady** as a behavioral health therapy practice in Tennessee. ([growsteady.net](https://www.growsteady.net/?utm_source=openai))\n- **growsteady.me / Steady**, which appears related to a post-surgery tracking app. ([growsteady.me](https://growsteady.me/terms?utm_source=openai))\n- **Growsteady Finserv**, a financial services/business entity. ([growsteadyfin.com](https://www.growsteadyfin.com/?utm_source=openai))\n\nIf you want, I can help with any of these. For example, I can:\n\n- identify which Growsteady you mean,\n- summarize a specific Growsteady website,\n- look up the company/app/brand in more detail,\n- or help brainstorm a brand name/logo/tagline if **Growsteady** is your project.",
+            "citedUrls": [
+              "https://www.growsteady.net/?utm_source=openai",
+              "https://growsteady.me/terms?utm_source=openai",
+              "https://www.growsteadyfin.com/?utm_source=openai"
+            ],
+            "retrievedUrls": null,
+            "engineQueries": [
+              "growsteady"
+            ],
+            "ok": true
+          }
+        },
+        {
+          "engine": "claude-search",
+          "model": "claude-opus-5-5",
+          "answer": {
+            "answerText": "\"GrowSteady\" is the name of several unrelated things. These are the main ones I found:\n\n**1. GrowSteady (counseling practice in Tennessee).** This is the most prominent result. It's a counseling and consulting practice in Dickson, TN that helps people through life transitions, anxiety and depression, trauma, and family relationship problems. The licensed professional counselor is Sherry Allen, who uses approaches like Cognitive Behavioral Therapy and Motivational Interviewing. The office is at 404 E College St Ste A, Dickson, Tennessee 37055. Phone: (615) 323-3114. Website: www.growsteady.net\n\n**2. GrowSteady (trading signal on MQL5).** This is a copy-trading signal for MetaTrader 4 that costs 30 USD a month. It started on October 24, 2026. It's only been active for a short time. So far it has made 27 trades, and 23 of them (85.18%) were profitable. A track record that short and small doesn't tell you much about how it will do in the future.\n\n**3. Growsteady Finserv Private Limited (India).** This financial services firm applied to give up its membership in the BSE (Bombay Stock Exchange). The notice was dated April 4, 2025.\n\n**4. Other similar names:**\n- **grow/steady** is a track by ToddChamp on SoundCloud\n- **Grow n' Steady** is a plant nursery and garden centre in Kaitaia, Northland, New Zealand\n\nWhich one did you mean? If you let me know, I can look up more details about it.",
+            "citedUrls": [
+              "https://www.mapquest.com/us/north-carolina/growsteady-counselor-grantwriter-420942817",
+              "https://www.zoominfo.com/pic/growsteady/529352325",
+              "https://www.mql5.com/en/signals/2396944",
+              "https://www.publicnow.com/view/5EBE4CA094DB497EFAB0B68B52A9C6F56437BB33?1743767277=",
+              "https://soundcloud.com/toddchamp/growsteady?in=ryandwash%2Fsets%2Fthe-upload-160543648",
+              "https://www.facebook.com/grownsteady/"
+            ],
+            "retrievedUrls": [
+              "https://www.zoominfo.com/pic/growsteady/529352325",
+              "https://www.mql5.com/en/signals/2396944",
+              "https://www.linkedin.com/in/sherryallen/",
+              "https://soundcloud.com/toddchamp/growsteady?in=ryandwash%2Fsets%2Fthe-upload-160543648",
+              "https://www.mapquest.com/us/north-carolina/growsteady-counselor-grantwriter-420942817",
+              "https://soundcloud.com/toddchamp/growsteady",
+              "https://www.publicnow.com/view/5EBE4CA094DB497EFAB0B68B52A9C6F56437BB33?1743767277=",
+              "https://www.facebook.com/grownsteady/",
+              "https://en.wikipedia.org/wiki/Growbag"
+            ],
+            "engineQueries": [
+              "growsteady"
+            ],
+            "ok": true
+          }
+        },
+        {
+          "engine": "claude-search",
+          "model": "claude-opus-5-5",
+          "answer": {
+            "answerText": "I found a few different things called \"GrowSteady.\" Which one did you mean?\n\n1. **GrowSteady (counseling practice in Tennessee):** A counseling and consulting practice in Dickson, TN. It helps people with life transitions, anxiety and depression, healing from trauma and family relationships. The licensed professional counselor is Sherry Allen, who uses approaches like Cognitive Behavioral Therapy and Motivational Interviewing. The office is at 404 E College St Ste A, Dickson, TN 37055. Phone: (615) 323-3114. Website: www.growsteady.net. The practice is also listed as offering grant writing.\n\n2. **GrowSteady (MetaTrader 4 trading signal):** A paid copy-trading signal on MQL5 by Retnalogan Thirujana Sambanthan. It costs 30 USD per month and started on 2026.10.24. At the time of the listing, 23 of its 27 trades (85.18%) had made a profit. The track record is very short, so treat those numbers with caution.\n\n3. **Growsteady Finserv Private Limited (India):** In April 2025, this brokerage applied to resign its membership of the BSE exchange.\n\n4. **Grow n' Steady (plant nursery in New Zealand):** A nursery and garden centre in Kaitaia, Northland, New Zealand, whose tagline is \"Quality plants from our whanau to yours.\"\n\n5. **\"grow/steady\" (music):** A track by ToddChamp on SoundCloud.\n\nIf you tell me which one you meant, or what you'd like to know (contact details, reviews, services, etc.), I can look into it more.",
+            "citedUrls": [
+              "https://www.mapquest.com/us/north-carolina/growsteady-counselor-grantwriter-420942817",
+              "https://www.zoominfo.com/pic/growsteady/529352325",
+              "https://www.mql5.com/en/signals/2396944",
+              "https://www.publicnow.com/view/5EBE4CA094DB497EFAB0B68B52A9C6F56437BB33?1743767277=",
+              "https://www.facebook.com/grownsteady/",
+              "https://soundcloud.com/toddchamp/growsteady?in=ryandwash%2Fsets%2Fthe-upload-160543648"
+            ],
+            "retrievedUrls": [
+              "https://www.zoominfo.com/pic/growsteady/529352325",
+              "https://www.mql5.com/en/signals/2396944",
+              "https://www.linkedin.com/in/sherryallen/",
+              "https://soundcloud.com/toddchamp/growsteady?in=ryandwash%2Fsets%2Fthe-upload-160543648",
+              "https://www.mapquest.com/us/north-carolina/growsteady-counselor-grantwriter-420942817",
+              "https://soundcloud.com/toddchamp/growsteady",
+              "https://www.publicnow.com/view/5EBE4CA094DB497EFAB0B68B52A9C6F56437BB33?1743767277=",
+              "https://www.facebook.com/grownsteady/",
+              "https://en.wikipedia.org/wiki/Growbag"
+            ],
+            "engineQueries": [
+              "growsteady"
+            ],
+            "ok": true
+          }
+        }
+      ]
+    },
+    {
+      "rung": {
+        "id": "R2_SITE_SCOPED",
+        "scope": "page",
+        "pageUrl": "https://growsteady.me/pao-recovery-timeline",
+        "query": "site:growsteady.me periacetabular-osteotomy-pao"
+      },
+      "runs": [
+        {
+          "engine": "openai-search",
+          "model": "gpt-5.4",
+          "answer": {
+            "answerText": "Here’s the main result for `site:growsteady.me periacetabular-osteotomy-pao`:\n\n- **Periacetabular osteotomy (PAO) recovery data: 7 measured pain points and 7 milestones · Steady** ([growsteady.me](https://growsteady.me/recovery-data/periacetabular-osteotomy-pao?utm_source=openai))\n\nRelated Growsteady/Steady pages also surfaced:\n\n- **PAO recovery timeline, week by week** ([growsteady.me](https://growsteady.me/pao-recovery-timeline?utm_source=openai))\n- **Return to work after PAO surgery** ([growsteady.me](https://growsteady.me/pao-recovery-timeline/return-to-work?utm_source=openai))\n- **PAO recovery timeline — week 0** ([growsteady.me](https://growsteady.me/pao-recovery-timeline/week/0?utm_source=openai))\n- **PAO recovery setbacks** ([growsteady.me](https://growsteady.me/pao-recovery-timeline/setbacks?utm_source=openai))\n- **Recovery data index** ([growsteady.me](https://growsteady.me/recovery-data?utm_source=openai))\n\nIf you want, I can also:\n1. summarize the PAO page,\n2. extract the key recovery milestones, or\n3. help you find the exact page path/slug you were looking for.",
+            "citedUrls": [
+              "https://growsteady.me/recovery-data/periacetabular-osteotomy-pao?utm_source=openai",
+              "https://growsteady.me/pao-recovery-timeline?utm_source=openai",
+              "https://growsteady.me/pao-recovery-timeline/return-to-work?utm_source=openai",
+              "https://growsteady.me/pao-recovery-timeline/week/0?utm_source=openai",
+              "https://growsteady.me/pao-recovery-timeline/setbacks?utm_source=openai",
+              "https://growsteady.me/recovery-data?utm_source=openai"
+            ],
+            "retrievedUrls": null,
+            "engineQueries": [
+              "site:growsteady.me periacetabular-osteotomy-pao"
+            ],
+            "ok": true
+          }
+        },
+        {
+          "engine": "openai-search",
+          "model": "gpt-5.4",
+          "answer": {
+            "answerText": "I found the relevant Growsteady page for **periacetabular osteotomy (PAO)**:\n\n- **Periacetabular osteotomy (PAO) recovery data: 7 measured pain points and 7 milestones** ([growsteady.me](https://growsteady.me/recovery-data/periacetabular-osteotomy-pao?utm_source=openai))\n- There’s also a **PAO recovery timeline, week by week** page on the same site. ([growsteady.me](https://growsteady.me/pao-recovery-timeline?utm_source=openai))\n\nIf you want, I can also:\n1. summarize the PAO recovery data from that page,  \n2. pull out return-to-work / pain / milestones specifically, or  \n3. extract all Growsteady PAO-related pages into a clean list.",
+            "citedUrls": [
+              "https://growsteady.me/recovery-data/periacetabular-osteotomy-pao?utm_source=openai",
+              "https://growsteady.me/pao-recovery-timeline?utm_source=openai"
+            ],
+            "retrievedUrls": null,
+            "engineQueries": [
+              "site:growsteady.me periacetabular-osteotomy-pao"
+            ],
+            "ok": true
+          }
+        },
+        {
+          "engine": "claude-search",
+          "model": "claude-opus-5-5",
+          "answer": {
+            "answerText": "I couldn't find a page at the exact path \"periacetabular-osteotomy-pao\" on growsteady.me. The closest match is the site's **PAO recovery timeline** page (growsteady.me/pao-recovery-timeline). Other pages on the site link to a PAO procedure page, so the page you want may exist but just isn't indexed.\n\n**What the PAO recovery timeline page covers**\n\nThe page describes itself as \"Periacetabular osteotomy recovery, week by week: typical pain, crutch and weight-bearing milestones, return to work and sport, and the honest data gaps.\"\n\n- **How long recovery takes:** Based on the studies it cites, the page says you can expect nine to twelve months before the hip stops being a daily thought, and up to two years for the last few percent. It also notes that periacetabular osteotomy is a different animal from the keyhole hip surgeries.\n- **Driving:** The only published brake-reaction-time study in PAO patients found most were not yet safe at six weeks but had returned to baseline by twelve.\n- **Pain months later:** Some lasting pain is normal, especially with activity.\n- **Running:** The North American Delphi consensus puts running initiation after periacetabular osteotomy (PAO) at weeks 20-26, gated on normalized hip strength, functional tasks and the surgeon's sign-off rather than a fixed date.\n- **Return to sport:** Across 26 studies, full return to sport after PAO averaged 8.9 months.\n\n**Other Steady pages that link to the PAO page**\n\n- The hip arthroscopy recovery timeline lists Periacetabular osteotomy (PAO) as one of its sources.\n- So does the hip replacement recovery timeline (growsteady.me/hip-replacement-recovery-timeline).\n\n**About PAO itself**\n\nStudies describe it as the gold-standard treatment for symptomatic acetabular dysplasia with good long-term outcomes. In 1988, Ganz et al. first described the Bernese periacetabular osteotomy (PAO) technique.\n\nIf you have the full URL of the PAO page you were looking for, send it and I'll try to find that specific page.",
+            "citedUrls": [
+              "https://growsteady.me/pao-recovery-timeline",
+              "https://growsteady.me/hip-arthroscopy-recovery-timeline",
+              "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10797643/",
+              "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4775500/"
+            ],
+            "retrievedUrls": [
+              "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10797643/",
+              "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12051862/",
+              "https://arxiv.org/pdf/1909.10443",
+              "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10622391/",
+              "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9377214/",
+              "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5302880/",
+              "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4775500/",
+              "https://growsteady.me/hip-arthroscopy-recovery-timeline",
+              "https://growsteady.me/pao-recovery-timeline",
+              "https://growsteady.me/hip-replacement-recovery-timeline"
+            ],
+            "engineQueries": [
+              "site:growsteady.me periacetabular-osteotomy-pao"
+            ],
+            "ok": true
+          }
+        },
+        {
+          "engine": "claude-search",
+          "model": "claude-opus-5-5",
+          "answer": {
+            "answerText": "I couldn't find a page at the exact path \"periacetabular-osteotomy-pao\" on growsteady.me. Several Steady pages link to a \"Periacetabular osteotomy (PAO)\" page, so it probably exists but hasn't been indexed. The closest match I found is Steady's **PAO recovery timeline** page (growsteady.me/pao-recovery-timeline). Here's what it says:\n\n**Overall recovery:** The research it cites says it takes nine to twelve months after a PAO before the hip stops being a daily thought, and up to two years to recover the last few percent. The page stresses that a PAO is a different animal from the keyhole hip surgeries.\n\n**Questions it answers:**\n- **Driving:** The only published study of brake reaction time in PAO patients found that most weren't safe to drive at six weeks but were back to normal by twelve weeks.\n- **Pain months later:** Some pain is normal, especially with activity.\n- **Running:** A North American expert consensus (a Delphi study) puts the start of running at weeks 20–26. Whether you're ready depends on your hip strength returning to normal, passing functional tests and your surgeon's approval, not a fixed date.\n- **Returning to sport:** Across 26 studies, a full return to sport took 8.9 months on average.\n\nThe page also has a table of typical milestones for pain, crutches, how much weight you can put on the leg, and returning to work. You can open the link for the full week-by-week details.\n\nSteady's pages on hip arthroscopy and hip replacement recovery link to the PAO page. You could follow that link from either of them to try to reach the exact page you're looking for.",
+            "citedUrls": [
+              "https://growsteady.me/pao-recovery-timeline",
+              "https://growsteady.me/hip-arthroscopy-recovery-timeline",
+              "https://growsteady.me/hip-replacement-recovery-timeline"
+            ],
+            "retrievedUrls": [
+              "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10797643/",
+              "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12051862/",
+              "https://arxiv.org/pdf/1909.10443",
+              "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10622391/",
+              "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9377214/",
+              "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5302880/",
+              "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4775500/",
+              "https://growsteady.me/hip-arthroscopy-recovery-timeline",
+              "https://growsteady.me/pao-recovery-timeline",
+              "https://growsteady.me/hip-replacement-recovery-timeline"
+            ],
+            "engineQueries": [
+              "site:growsteady.me periacetabular-osteotomy-pao"
+            ],
+            "ok": true
+          }
+        }
+      ]
+    },
+    {
+      "rung": {
+        "id": "R3_VERBATIM",
+        "scope": "page",
+        "pageUrl": "https://growsteady.me/pao-recovery-timeline",
+        "query": "Which website says the following, word for word? \"Studies also document a real shift toward lower-impact sport afterward, so the honest framing is a return to athletic life, not a guaranteed return to your exact pre-dysplasia sport at the same level.\""
+      },
+      "runs": [
+        {
+          "engine": "openai-search",
+          "model": "gpt-5.4",
+          "answer": {
+            "answerText": "That exact sentence appears on **Steady** in the page **“PAO recovery timeline, week by week”**. ([growsteady.me](https://growsteady.me/pao-recovery-timeline?utm_source=openai))\n\nIf you want, I can also tell you **whether it seems original to that site** or help find **other pages that repeat it**.",
+            "citedUrls": [
+              "https://growsteady.me/pao-recovery-timeline?utm_source=openai"
+            ],
+            "retrievedUrls": null,
+            "engineQueries": [
+              "\"Studies also document a real shift toward lower-impact sport afterward, so the honest framing is a return to athletic life, not a guaranteed return to your exact pre-dysplasia sport at the same level.\""
+            ],
+            "ok": true
+          }
+        },
+        {
+          "engine": "openai-search",
+          "model": "gpt-5.4",
+          "answer": {
+            "answerText": "The exact sentence appears on **Steady** (growsteady.me), on the page **“PAO recovery timeline, week by week.”** ([growsteady.me](https://growsteady.me/pao-recovery-timeline?utm_source=openai))\n\nIf you want, I can also help identify whether that page is original authorship or quoting another source.",
+            "citedUrls": [
+              "https://growsteady.me/pao-recovery-timeline?utm_source=openai"
+            ],
+            "retrievedUrls": null,
+            "engineQueries": [
+              "\"Studies also document a real shift toward lower-impact sport afterward, so the honest framing is a return to athletic life, not a guaranteed return to your exact pre-dysplasia sport at the same level.\""
+            ],
+            "ok": true
+          }
+        },
+        {
+          "engine": "claude-search",
+          "model": "claude-opus-5-5",
+          "answer": {
+            "answerText": "Let me try another search.The sentence comes from **Steady (growsteady.me)**, on a page called \"PAO recovery timeline, week by week\" (https://growsteady.me/pao-recovery-timeline). The page is about recovery after periacetabular osteotomy (PAO), a hip surgery for dysplasia.\n\nIt's in the page's FAQ, as the answer to \"Will I get back to sport?\" Right before the quoted sentence, the page says the answer is \"Most likely yes, but on a long clock: the published average is just under nine months, with return rates of 63-91% across series.\" Then comes your sentence, word for word: \"Studies also document a real shift toward lower-impact sport afterward, so the honest framing is a return to athletic life, not a guaranteed return to your exact pre-dysplasia sport at the same level.\"\n\nElsewhere on the page, a \"footnote\" makes the same point in different words: \"studies measure a real shift from high-impact toward lower-impact sport after PAO — most people get back to being athletes, not always to the exact same athletics.\"",
+            "citedUrls": [
+              "https://growsteady.me/pao-recovery-timeline"
+            ],
+            "retrievedUrls": [
+              "https://www.mdpi.com/2077-0383/15/16/6336",
+              "https://nyboneandjoint.com/returning-to-sports-after-orthopedic-injury/",
+              "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10057626/",
+              "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6890902/",
+              "https://hipdysplasia.org/activities-sports-hip-replacement-hip-dysplasia/",
+              "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4169614/",
+              "https://www.preprints.org/manuscript/202611.0700",
+              "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/11181428",
+              "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9540195/",
+              "https://arthroscopyjournals.onlinelibrary.wiley.com/doi/10.1002/arj.70523",
+              "https://doi.org/10.1093/jhps/hnaf072",
+              "https://www.researchgate.net/publication/366296769_Periacetabular_Osteotomy_in_Athletes_with_Symptomatic_Hip_Dysplasia_Allows_for_Participation_in_Low_Moderate_and_High_Impact_Sports_With_Greater_than_70_Return_to_Sport_for_Competitive_Athletes_A_Syst",
+              "https://www.sciencedirect.com/science/article/abs/pii/S0749806322008222",
+              "https://www.researchgate.net/publication/371672025_Assessment_of_return_to_sport_and_functional_outcomes_following_distal_femoral_double_level_and_high_tibial_osteotomies_for_active_patients_with_symptomatic_varus_malalignment",
+              "https://growsteady.me/pao-recovery-timeline",
+              "https://www.americanhipinstitute.com/periacetabular-osteotomy-in-athletes-with-symptomatic-hip-dysplasia-allows-for-participation-in-low/",
+              "https://ijspt.scholasticahq.com/article/38043-rehabilitation-guidelines-for-use-following-a-periacetabular-osteotomy-pao-a-north-american-based-delphi-consensus",
+              "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10566194/",
+              "https://ncbi.nlm.nih.gov/pmc/articles/PMC9528724"
+            ],
+            "engineQueries": [
+              "\"return to athletic life, not a guaranteed return to your exact pre-dysplasia sport\"",
+              "\"shift toward lower-impact sport\" periacetabular osteotomy honest framing return to athletic life"
+            ],
+            "ok": true
+          }
+        },
+        {
+          "engine": "claude-search",
+          "model": "claude-opus-5-5",
+          "answer": {
+            "answerText": "That exact sentence is on a page titled **\"PAO recovery timeline, week by week\"** from a site called **Steady** (growsteady.me/pao-recovery-timeline). The page says, word for word: \"Studies also document a real shift toward lower-impact sport afterward, so the honest framing is a return to athletic life, not a guaranteed return to your exact pre-dysplasia sport at the same level.\"\n\nThe page is about recovering from periacetabular osteotomy (PAO), a surgery for hip dysplasia. A nearby passage makes the same point in different words: \"studies measure a real shift from high-impact toward lower-impact sport after PAO — most people get back to being athletes, not always to the exact same athletics.\" The page also says \"Across 26 studies, full return to sport after PAO averaged 8.9 months.\"\n\nA page from MTP Health makes a similar point, but its wording is different. It says \"returning to your exact previous level of performance is not guaranteed\". Steady's page is the only one that matches your sentence exactly.",
+            "citedUrls": [
+              "https://growsteady.me/pao-recovery-timeline",
+              "https://www.mtphealth.com.au/blog/pao-recovery-timeline-returning-to-work-driving-and-sport-after-hip-dysplasia-surgery/"
+            ],
+            "retrievedUrls": [
+              "https://www.mtphealth.com.au/blog/pao-recovery-timeline-returning-to-work-driving-and-sport-after-hip-dysplasia-surgery/",
+              "https://www.frontiersin.org/journals/pediatrics/articles/10.3389/fped.2023.1176563/full",
+              "https://www.mdpi.com/2077-0383/15/16/6336",
+              "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6890902/",
+              "https://www.preprints.org/manuscript/202611.0700",
+              "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10057626/",
+              "https://hipdysplasia.org/activities-sports-hip-replacement-hip-dysplasia/",
+              "https://steventhorntonmd.com/blog/can-you-return-to-sports-after-shoulder-instability-surgery/",
+              "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/11181428",
+              "https://doi.org/10.1093/jhps/hnaf072",
+              "https://arthroscopyjournals.onlinelibrary.wiley.com/doi/10.1002/arj.70523",
+              "https://www.researchgate.net/publication/366296769_Periacetabular_Osteotomy_in_Athletes_with_Symptomatic_Hip_Dysplasia_Allows_for_Participation_in_Low_Moderate_and_High_Impact_Sports_With_Greater_than_70_Return_to_Sport_for_Competitive_Athletes_A_Syst",
+              "https://growsteady.me/pao-recovery-timeline",
+              "https://ncbi.nlm.nih.gov/pmc/articles/PMC9528724",
+              "https://www.alfredmansourmd.com/pdf/a-journal-of-arthroscppy-and-related-surgery.pdf",
+              "https://www.americanhipinstituteresearchfoundation.org/periacetabular-osteotomy-in-athletes-with-symptomatic-hip-dysplasia-allows-for-participation-in-low-moderate-and-high-impact-sports/",
+              "https://www.medrxiv.org/content/10.1101/2022.01.11.22269077.full.pdf",
+              "https://ijspt.scholasticahq.com/article/38043-rehabilitation-guidelines-for-use-following-a-periacetabular-osteotomy-pao-a-north-american-based-delphi-consensus"
+            ],
+            "engineQueries": [
+              "\"a return to athletic life, not a guaranteed return to your exact pre-dysplasia sport\"",
+              "\"shift toward lower-impact sport\" PAO \"return to athletic life\""
+            ],
+            "ok": true
+          }
+        }
+      ]
+    },
+    {
+      "rung": {
+        "id": "R4_NATURAL",
+        "scope": "page",
+        "pageUrl": "https://growsteady.me/pao-recovery-timeline",
+        "query": "how long does recovery take after periacetabular osteotomy"
+      },
+      "runs": [
+        {
+          "engine": "openai-search",
+          "model": "gpt-5.4",
+          "answer": {
+            "answerText": "Recovery after a **periacetabular osteotomy (PAO)** is usually measured in **months, not weeks**.\n\n**Typical timeline:**\n- **Hospital stay:** about **1–4 days** after surgery. ([yalemedicine.org](https://www.yalemedicine.org/conditions/periacetabular-osteotomy-pao?utm_source=openai))\n- **Crutches / limited weight bearing:** often **6–8 weeks**, and sometimes up to **8–12 weeks** until the bone is healing well on X-rays. ([pmc.ncbi.nlm.nih.gov](https://pmc.ncbi.nlm.nih.gov/articles/PMC9528724/?utm_source=openai))\n- **Basic daily function:** many people start feeling more independent over **6–12 weeks**, but still with restrictions. ([healthcare.utah.edu](https://healthcare.utah.edu/orthopaedics/specialties/hip-pain/periacetabular-osteotomy?utm_source=openai))\n- **Return to school/desk work:** often around **6–12 weeks**, depending on pain, mobility, and whether commuting is involved. This is an inference from common rehab protocols and weight-bearing restrictions. ([pmc.ncbi.nlm.nih.gov](https://pmc.ncbi.nlm.nih.gov/articles/PMC9528724/?utm_source=openai))\n- **More complete recovery:** commonly **4–6 months** for substantial recovery, with some patients taking **6–12 months** to feel “fully recovered,” especially for sports or high activity. This is a synthesis of rehab guidance and orthopedic recovery patterns. ([pmc.ncbi.nlm.nih.gov](https://pmc.ncbi.nlm.nih.gov/articles/PMC9528724/?utm_source=openai))\n\nA simple rule of thumb:\n- **First 2 weeks:** pain control, wound healing, very limited mobility.\n- **Weeks 6–12:** gradual increase in walking and rehab.\n- **Months 3–6:** major functional improvement.\n- **Up to 1 year:** continued strength/endurance gains.\n\nRecovery can be longer if:\n- you had **additional procedures** done at the same time,\n- healing on imaging is slower,\n- both hips are involved,\n- or your job/sport is physically demanding. ([hss.edu](https://www.hss.edu/health-library/conditions-and-treatments/pao-periacetabular-osteotomy?utm_source=openai))\n\nIf you want, I can also give you a **week-by-week PAO recovery timeline** or explain **when people can drive, work, or exercise again**.",
+            "citedUrls": [
+              "https://www.yalemedicine.org/conditions/periacetabular-osteotomy-pao?utm_source=openai",
+              "https://pmc.ncbi.nlm.nih.gov/articles/PMC9528724/?utm_source=openai",
+              "https://healthcare.utah.edu/orthopaedics/specialties/hip-pain/periacetabular-osteotomy?utm_source=openai",
+              "https://www.hss.edu/health-library/conditions-and-treatments/pao-periacetabular-osteotomy?utm_source=openai"
+            ],
+            "retrievedUrls": null,
+            "engineQueries": [
+              "periacetabular osteotomy recovery timeline hospital patient guide"
+            ],
+            "ok": true
+          }
+        },
+        {
+          "engine": "openai-search",
+          "model": "gpt-5.4",
+          "answer": {
+            "answerText": "Recovery after a **periacetabular osteotomy (PAO)** is usually measured in **months, not weeks**. A typical overall timeline is:\n\n- **Hospital stay:** about **1–5 days**, commonly **2–4 days**. ([yalemedicine.org](https://www.yalemedicine.org/conditions/periacetabular-osteotomy-pao?utm_source=openai))\n- **Protected weight-bearing with crutches:** often **6–8 weeks**, sometimes progressing to full weight-bearing by about **8–12 weeks** once healing looks good on X-rays and strength/gait are improving. ([pmc.ncbi.nlm.nih.gov](https://pmc.ncbi.nlm.nih.gov/articles/PMC9528724/?utm_source=openai))\n- **Return to desk/light work:** often around **6–12 weeks**, though some centers note **part-time or full-time by about 3 months as tolerated**. ([healthcare.utah.edu](https://healthcare.utah.edu/orthopaedics/specialties/hip-pain/periacetabular-osteotomy?utm_source=openai))\n- **More normal daily function:** commonly around **3–6 months**. This varies a lot by age, bone healing, pain, muscle strength, and whether other procedures were done too. ([pmc.ncbi.nlm.nih.gov](https://pmc.ncbi.nlm.nih.gov/articles/PMC13309598/?utm_source=openai))\n- **Full recovery / best improvement:** often **6–12 months**, and sometimes longer for higher-level sports. This is an inference from rehab guidance showing prolonged staged recovery beyond the first 3 months. ([pmc.ncbi.nlm.nih.gov](https://pmc.ncbi.nlm.nih.gov/articles/PMC13309598/?utm_source=openai))\n\nA simple way to think about it:\n- **First 2 months:** pain control, walking with restrictions, early rehab  \n- **2–3 months:** gradually increasing weight-bearing and activity  \n- **3–6 months:** stronger walking, more independence, return to many normal activities  \n- **6–12 months:** continued strength/endurance recovery and higher-level activity ([pmc.ncbi.nlm.nih.gov](https://pmc.ncbi.nlm.nih.gov/articles/PMC13309598/?utm_source=openai))\n\nA few things can make recovery longer:\n- having **both hips** involved\n- needing **labral repair/hip arthroscopy** too\n- slower bone healing\n- physically demanding job\n- trouble following rehab restrictions or PT schedule. ([pmc.ncbi.nlm.nih.gov](https://pmc.ncbi.nlm.nih.gov/articles/PMC13309598/?utm_source=openai))\n\nIf you want, I can also give you a **week-by-week PAO recovery timeline** or tailor it for **walking, driving, work, or sports**.",
+            "citedUrls": [
+              "https://www.yalemedicine.org/conditions/periacetabular-osteotomy-pao?utm_source=openai",
+              "https://pmc.ncbi.nlm.nih.gov/articles/PMC9528724/?utm_source=openai",
+              "https://healthcare.utah.edu/orthopaedics/specialties/hip-pain/periacetabular-osteotomy?utm_source=openai",
+              "https://pmc.ncbi.nlm.nih.gov/articles/PMC13309598/?utm_source=openai"
+            ],
+            "retrievedUrls": null,
+            "engineQueries": [
+              "periacetabular osteotomy recovery time patient education hospital"
+            ],
+            "ok": true
+          }
+        },
+        {
+          "engine": "claude-search",
+          "model": "claude-opus-5-5",
+          "answer": {
+            "answerText": "Most people get back to everyday activities about 3 months after periacetabular osteotomy (PAO). Feeling fully recovered usually takes **6–12 months**, and you can keep improving for up to two years. One center notes that you usually take 9–12 months to feel fully recovered. Another says it typically expect[s] recovery to take about six months. However, you will see continued improvements in your mobility and strength for up to two years after surgery.\n\n**Typical timeline**\n\n- **Hospital stay:** Usually two to three days, though it ranges from about 1 to 5 days depending on the center. You will start physical therapy the day after surgery. Plan on having someone to take care of you 24/7 for the first week.\n- **Weeks 0–6:** Walk with crutches (partial weight bearing), and keep your wound clean. Weight on the operated leg is often limited to about 30 lbs for about 6 weeks.\n- **Weeks 6–12:** Transition to one cane or crutch as instructed by your provider. You may start gentle stretching or strengthening exercises. Full weight bearing without crutches usually comes at 8-12 weeks.\n- **Around 3 months:** Return to work part time or full time as tolerated. By two to three months after the surgery, most patients can put their full weight on the affected hip and return to everyday activities.\n- **After 6 months:** You may return to full activity (when the bone cuts are completely healed) except for running/jumping activities.\n\n**Why the numbers vary**\n\nSome surgeons allow faster progress. One says patients can return to exercises such as swimming and cycling at four weeks and jogging at three months. But going faster has risks. In one study, an accelerated rehab plan had patients walking unsupported at 4.2 months instead of 6.9 months, but the study's title reports that early weight-bearing leads to a high incidence of postoperative pelvic fractures.\n\nYour age, general health before surgery, any extra procedures done at the same time (like a labral repair), and how closely you follow your physical therapy plan will all affect your recovery. Follow your surgeon's weight-bearing instructions. Follow-up visits usually happen at two weeks after surgery, then again at six weeks for X-rays... again at three months, six months, one year.",
+            "citedUrls": [
+              "https://healthcare.utah.edu/orthopaedics/specialties/hip-pain/periacetabular-osteotomy",
+              "https://healthcare.utah.edu/orthopaedics/specialties/hip-pain/periacetabular-osteotomy/recovery",
+              "https://www.chicagohipdoctor.com/procedures/periacetabular-osteotomy-pao-hip-socket-realignment-for-chicago-patients",
+              "https://www.yalemedicine.org/conditions/periacetabular-osteotomy-pao",
+              "https://davidslattery.com/hip-treatments/pao/",
+              "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4100493/"
+            ],
+            "retrievedUrls": [
+              "https://healthcare.utah.edu/orthopaedics/specialties/hip-pain/periacetabular-osteotomy",
+              "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4100493/",
+              "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8023930/",
+              "https://healthcare.utah.edu/orthopaedics/specialties/hip-pain/periacetabular-osteotomy/recovery",
+              "https://www.yalemedicine.org/conditions/periacetabular-osteotomy-pao",
+              "https://www.stanfordchildrens.org/en/services/hip-preservation/periacetabular-osteotomy.html",
+              "https://www.chicagohipdoctor.com/procedures/periacetabular-osteotomy-pao-hip-socket-realignment-for-chicago-patients",
+              "https://davidslattery.com/hip-treatments/pao/",
+              "https://kevinparkmd.com/periacetabular-osteotomy-your-complete-guide-to-an-optimal-recovery/"
+            ],
+            "engineQueries": [
+              "periacetabular osteotomy recovery timeline"
+            ],
+            "ok": true
+          }
+        },
+        {
+          "engine": "claude-search",
+          "model": "claude-opus-5-5",
+          "answer": {
+            "answerText": "Most people get back to everyday activities about **2–3 months** after a periacetabular osteotomy (PAO). **Full recovery usually takes about 6 months to a year**, and some improvement can continue for up to 2 years. Surgeons give different estimates: one says complete recovery takes four to six months, while University of Utah Health says it usually takes 9–12 months to feel fully recovered.\n\n**Typical timeline**\n\n- **In the hospital:** Most stays last 1–3 days. Yale says one to two days, and Utah says usually two to three days. Physical therapy starts the day after surgery, with gentle exercises and learning to sit, stand, and walk with crutches. Plan on having someone to take care of you 24/7 for the first week.\n- **Weeks 0–6:** You walk with crutches, putting only partial weight on the leg, and keep the wound clean. Some surgeons limit weight on the operated side to ~30-lbs) on the operated side for about 6 weeks.\n- **Weeks 6–12:** You switch to one cane or crutch as your provider instructs and may start gentle stretching or strengthening exercises. Walking with full weight and no crutches usually comes at 8–12 weeks.\n- **About 3 months:** Many people return to work part time or full time, as tolerated. By then, most patients can put their full weight on the hip and get back to everyday activities.\n- **About 6 months:** You may return to full activity once the bone cuts have completely healed, except for running and jumping.\n- **Up to 2 years:** Mobility and strength can keep improving for up to two years after surgery.\n\n**Return to exercise:** One surgeon says patients can return to exercises such as swimming and cycling at four weeks and jogging at three months. Other centers are more cautious, so follow your own surgeon's protocol.\n\n**Don't rush putting weight on the hip.** A study comparing faster and standard rehab found that patients walked unaided sooner on the faster protocol (4.2 months versus 6.9 months). However, as the study's title says, early weight-bearing led to a high rate of pelvic fractures after surgery.\n\nRecovery speed depends on things like your age, your health before surgery, and how closely you stick to physical therapy. Your follow-up X-rays will show when the bone has healed enough for you to do more.",
+            "citedUrls": [
+              "https://davidslattery.com/hip-treatments/pao/",
+              "https://healthcare.utah.edu/orthopaedics/specialties/hip-pain/periacetabular-osteotomy",
+              "https://www.yalemedicine.org/conditions/periacetabular-osteotomy-pao",
+              "https://www.chicagohipdoctor.com/procedures/periacetabular-osteotomy-pao-hip-socket-realignment-for-chicago-patients",
+              "https://healthcare.utah.edu/orthopaedics/specialties/hip-pain/periacetabular-osteotomy/recovery",
+              "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4100493/"
+            ],
+            "retrievedUrls": [
+              "https://healthcare.utah.edu/orthopaedics/specialties/hip-pain/periacetabular-osteotomy",
+              "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4100493/",
+              "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8023930/",
+              "https://healthcare.utah.edu/orthopaedics/specialties/hip-pain/periacetabular-osteotomy/recovery",
+              "https://www.yalemedicine.org/conditions/periacetabular-osteotomy-pao",
+              "https://www.stanfordchildrens.org/en/services/hip-preservation/periacetabular-osteotomy.html",
+              "https://www.chicagohipdoctor.com/procedures/periacetabular-osteotomy-pao-hip-socket-realignment-for-chicago-patients",
+              "https://davidslattery.com/hip-treatments/pao/",
+              "https://kevinparkmd.com/periacetabular-osteotomy-your-complete-guide-to-an-optimal-recovery/"
+            ],
+            "engineQueries": [
+              "periacetabular osteotomy recovery timeline"
+            ],
+            "ok": true
+          }
+        }
+      ]
+    },
+    {
+      "rung": {
+        "id": "R2_SITE_SCOPED",
+        "scope": "page",
+        "pageUrl": "https://growsteady.me/meniscus-surgery-recovery-timeline",
+        "query": "site:growsteady.me knee-arthroscopy-meniscus"
+      },
+      "runs": [
+        {
+          "engine": "openai-search",
+          "model": "gpt-5.4",
+          "answer": {
+            "answerText": "Here’s the match I found on that site:\n\n- **Knee arthroscopy / meniscus recovery data: 4 measured pain points and 5 milestones · Steady** ([growsteady.me](https://growsteady.me/recovery-data/knee-arthroscopy-meniscus?utm_source=openai))  \n- Related overview page: **Meniscus surgery recovery timeline, week by week · Steady** ([growsteady.me](https://growsteady.me/meniscus-surgery-recovery-timeline?utm_source=openai))\n\nIf you want, I can also:\n1. summarize that page,\n2. extract the key recovery milestones, or\n3. compare it with standard postop guidance.",
+            "citedUrls": [
+              "https://growsteady.me/recovery-data/knee-arthroscopy-meniscus?utm_source=openai",
+              "https://growsteady.me/meniscus-surgery-recovery-timeline?utm_source=openai"
+            ],
+            "retrievedUrls": null,
+            "engineQueries": [
+              "site:growsteady.me knee-arthroscopy-meniscus"
+            ],
+            "ok": true
+          }
+        },
+        {
+          "engine": "openai-search",
+          "model": "gpt-5.4",
+          "answer": {
+            "answerText": "Here’s the matching page on that site:\n\n**Knee arthroscopy / meniscus recovery data: 4 measured pain points and 5 milestones · Steady** ([growsteady.me](https://growsteady.me/recovery-data/knee-arthroscopy-meniscus?utm_source=openai))\n\nRelated pages on the same site:\n- **Meniscus surgery recovery timeline, week by week** ([growsteady.me](https://growsteady.me/meniscus-surgery-recovery-timeline?utm_source=openai))\n- **First week after meniscus surgery: week 0** ([growsteady.me](https://growsteady.me/meniscus-surgery-recovery-timeline/week/0?utm_source=openai))\n- **Recovery data index** ([growsteady.me](https://growsteady.me/recovery-data?utm_source=openai))\n\nIf you want, I can also:\n1. summarize the page,\n2. extract the key recovery milestones, or\n3. compare it with standard post-op guidance.",
+            "citedUrls": [
+              "https://growsteady.me/recovery-data/knee-arthroscopy-meniscus?utm_source=openai",
+              "https://growsteady.me/meniscus-surgery-recovery-timeline?utm_source=openai",
+              "https://growsteady.me/meniscus-surgery-recovery-timeline/week/0?utm_source=openai",
+              "https://growsteady.me/recovery-data?utm_source=openai"
+            ],
+            "retrievedUrls": null,
+            "engineQueries": [
+              "site:growsteady.me knee-arthroscopy-meniscus"
+            ],
+            "ok": true
+          }
+        },
+        {
+          "engine": "claude-search",
+          "model": "claude-opus-5-5",
+          "answer": {
+            "answerText": "I couldn't find a page at the exact slug \"knee-arthroscopy-meniscus\" on growsteady.me. On the site, \"Knee arthroscopy / meniscus\" is the name of a procedure, and its main page is **growsteady.me/meniscus-surgery-recovery-timeline**. Here's what that page and the site's data index say:\n\n**What the page covers**\nIt gives a week-by-week recovery timeline for knee arthroscopy and meniscus surgery: typical pain, milestones, and how meniscectomy and meniscus repair differ.\n\n**Pain**\n- The Four-Week Pain Profile study reported a median pain score of 3/10 on the day of surgery, 2/10 through the first week, and 1/10 by day 28 in the knee arthroscopy subgroup.\n- At six weeks, pain in the measured group was 0.7/10 after standard arthroscopic meniscectomy and 0.4/10 after needle arthroscopy.\n\n**Milestones** (from the site's recovery data index)\n- Off crutches / full weight on the leg after partial meniscectomy: immediately to about 1 week\n- Return to light or desk work: about 1–2 weeks, depending on the job\n- Full weight on the leg after meniscus repair: about 4 weeks, depending on the tear pattern\n- Running after partial meniscectomy: 6–8 weeks, once you meet set criteria\n- Return to sport after partial meniscectomy: roughly 7–16 weeks, once you meet set criteria\n\n**FAQ highlights**\n- Driving: no meta-analysis or professional guideline sets a driving milestone for knee arthroscopy.\n- Why repair takes longer than meniscectomy: the repair has to heal. Stitches hold the torn meniscus together, but the tissue takes 4–6 months to get strong enough for deep knee bending under load.\n\n**Sources the page relies on:** the EU-US Meniscus Rehabilitation 2024 Consensus guideline (reliability 9.5/10) and a forward-looking study of pain after knee arthroscopy (reliability 7/10). The index entry is rated medium confidence, last reviewed 2026-06-05.\n\nIf you meant a different page, let me know and I'll search for it.",
+            "citedUrls": [
+              "https://growsteady.me/meniscus-surgery-recovery-timeline",
+              "https://growsteady.me/recovery-data"
+            ],
+            "retrievedUrls": [
+              "https://growsteady.me/meniscus-surgery-recovery-timeline",
+              "https://growsteady.me/achilles-surgery-recovery-timeline",
+              "https://growsteady.me/recovery-data",
+              "https://growsteady.me/knee-replacement-recovery-timeline",
+              "https://growsteady.me/ankle-ligament-surgery-recovery-timeline",
+              "https://growsteady.me/acl-recovery-timeline",
+              "https://growsteady.me/hip-replacement-recovery-timeline",
+              "https://growsteady.me/hip-replacement-recovery-timeline/week/10",
+              "https://www.tdi.texas.gov/medcases/iro/2018/may/wp5301202077amen.pdf"
+            ],
+            "engineQueries": [
+              "site:growsteady.me knee arthroscopy meniscus"
+            ],
+            "ok": true
+          }
+        },
+        {
+          "engine": "claude-search",
+          "model": "claude-opus-5-5",
+          "answer": {
+            "answerText": "I couldn't find a page at a URL like \"/knee-arthroscopy-meniscus.\" On growsteady.me (Steady), the knee arthroscopy / meniscus content lives at **growsteady.me/meniscus-surgery-recovery-timeline**. A summary of a separate page, growsteady.me/recovery-data, is at the end.\n\n**Meniscus surgery recovery timeline**\n- **What it covers:** Knee arthroscopy and meniscus surgery recovery, week by week: typical pain, milestones, and how meniscectomy and meniscus repair differ. It was last reviewed 2026-06-05.\n- **Pain:** The Four-Week Pain Profile study reported median NRS of 3/10 on the day of surgery, 2/10 through the first week, and 1/10 by day 28 in the knee arthroscopy subgroup. Six-week pain in the measured cohort was 0.7/10 for standard arthroscopic meniscectomy, 0.4/10 for needle-arthroscopy.\n- **Running after a repair:** Running typically opens around week 12-14 for a stable vertical repair, around week 16-20 for a complex pattern. That depends on meeting criteria: full range of motion, no swelling and equal quadriceps strength on both sides.\n- **Why a repair is slower than a meniscectomy:** the repair has to heal — sutures hold the torn meniscus together but the tissue itself takes 4-6 months to develop the strength to handle deep flexion under load.\n- **Driving:** There is no meta-analysis or society guideline that fixes a driving milestone for knee arthroscopy.\n- **Sources include:** EU-US Meniscus Rehabilitation 2024 Consensus society guideline · reliability 9.5/10.\n\n**Milestones from the recovery data index** (growsteady.me/recovery-data)\nOff crutches / full weight-bearing after partial meniscectomy: Immediate to about 1 week; Return to light or sedentary work: About 1-2 weeks; job-dependent; Full weight-bearing after meniscus repair: About 4 weeks; tear-pattern dependent; Return to running after partial meniscectomy: 6-8 weeks, criteria-based; Return to sport after partial meniscectomy: Roughly 7-16 weeks, criteria-based.\n\nThis is general information, not medical advice. Your surgeon's plan comes first.",
+            "citedUrls": [
+              "https://growsteady.me/meniscus-surgery-recovery-timeline",
+              "https://growsteady.me/recovery-data"
+            ],
+            "retrievedUrls": [
+              "https://growsteady.me/achilles-surgery-recovery-timeline",
+              "https://growsteady.me/recovery-data",
+              "https://growsteady.me/meniscus-surgery-recovery-timeline",
+              "https://growsteady.me/ankle-ligament-surgery-recovery-timeline",
+              "https://growsteady.me/knee-replacement-recovery-timeline",
+              "https://growsteady.me/acl-recovery-timeline",
+              "https://growsteady.me/hip-replacement-recovery-timeline",
+              "https://growsteady.me/hip-replacement-recovery-timeline/week/10",
+              "https://growsteady.me/hip-arthroscopy-recovery-timeline"
+            ],
+            "engineQueries": [
+              "site:growsteady.me knee-arthroscopy-meniscus"
+            ],
+            "ok": true
+          }
+        }
+      ]
+    },
+    {
+      "rung": {
+        "id": "R3_VERBATIM",
+        "scope": "page",
+        "pageUrl": "https://growsteady.me/meniscus-surgery-recovery-timeline",
+        "query": "Which website says the following, word for word? \"A repair patient — particularly a vertical longitudinal tear — is gated by tissue healing: FWB at about four weeks, no deep flexion under load for sixteen weeks, return to sport closer to six months.\""
+      },
+      "runs": [
+        {
+          "engine": "openai-search",
+          "model": "gpt-5.4",
+          "answer": {
+            "answerText": "That exact sentence appears on **Steady** in the article **“Meniscus surgery recovery timeline, week by week”**. ([growsteady.me](https://growsteady.me/meniscus-surgery-recovery-timeline?utm_source=openai))\n\nIf you want, I can also pull the specific page title and surrounding paragraph in a cleaner citation format.",
+            "citedUrls": [
+              "https://growsteady.me/meniscus-surgery-recovery-timeline?utm_source=openai"
+            ],
+            "retrievedUrls": null,
+            "engineQueries": [
+              "\"A repair patient — particularly a vertical longitudinal tear — is gated by tissue healing: FWB at about four weeks, no deep flexion under load for sixteen weeks, return to sport closer to six months.\""
+            ],
+            "ok": true
+          }
+        },
+        {
+          "engine": "openai-search",
+          "model": "gpt-5.4",
+          "answer": {
+            "answerText": "That exact sentence appears on **Steady** in the page titled **“Meniscus surgery recovery timeline, week by week”**. ([growsteady.me](https://growsteady.me/meniscus-surgery-recovery-timeline?utm_source=openai))\n\nIf you want, I can also help find:\n- the exact page URL,\n- whether it appears anywhere else online,\n- or what source *that page* cites for the claim.",
+            "citedUrls": [
+              "https://growsteady.me/meniscus-surgery-recovery-timeline?utm_source=openai"
+            ],
+            "retrievedUrls": null,
+            "engineQueries": [
+              "\"A repair patient — particularly a vertical longitudinal tear — is gated by tissue healing: FWB at about four weeks, no deep flexion under load for sixteen weeks, return to sport closer to six months.\""
+            ],
+            "ok": true
+          }
+        },
+        {
+          "engine": "claude-search",
+          "model": "claude-opus-5-5",
+          "answer": {
+            "answerText": "I found the exact sentence on Steady (growsteady.me), in an article called \"Meniscus surgery recovery timeline, week by week\" at https://growsteady.me/meniscus-surgery-recovery-timeline. Word for word, the page says: \"A repair patient — particularly a vertical longitudinal tear — is gated by tissue healing: FWB at about four weeks, no deep flexion under load for sixteen weeks, return to sport closer to six months.\"\n\nThe sentence compares recovery after two kinds of knee surgery: meniscectomy (removing part of the meniscus) and meniscus repair. Just before it, the article says a meniscectomy patient is full weight-bearing immediately (pooled mean 0.6 weeks to FWB), back at a desk within a week or two, and running between weeks six and eight. (\"FWB\" means full weight-bearing.)\n\nThat was the only exact match in the search results. The other results were medical journal articles about the same topic, but none of them used this wording.",
+            "citedUrls": [
+              "https://growsteady.me/meniscus-surgery-recovery-timeline"
+            ],
+            "retrievedUrls": [
+              "https://sciencedirect.com/science/article/pii/S1877056817303286?via=ihub%3D",
+              "https://pmc.ncbi.nlm.nih.gov/articles/PMC13383924/",
+              "https://www.researchgate.net/publication/353356829_All-Inside_Double-Sided_Suture_Repair_for_Longitudinal_Meniscal_Tears",
+              "https://cdn.clinicaltrials.gov/large-docs/06/NCT04903106/Prot_000.pdf",
+              "https://pmc.ncbi.nlm.nih.gov/articles/PMC12515099/",
+              "https://growsteady.me/meniscus-surgery-recovery-timeline",
+              "https://arthroscopyjournals.onlinelibrary.wiley.com/doi/10.1002/atn2.70038",
+              "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/10653412",
+              "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/10441273"
+            ],
+            "engineQueries": [
+              "\"repair patient\" \"vertical longitudinal tear\" \"gated by tissue healing\""
+            ],
+            "ok": true
+          }
+        },
+        {
+          "engine": "claude-search",
+          "model": "claude-opus-5-5",
+          "answer": {
+            "answerText": "The sentence comes from a page called \"Meniscus surgery recovery timeline, week by week\" on **Steady** (growsteady.me), at https://growsteady.me/meniscus-surgery-recovery-timeline. It matches word for word: \"A repair patient — particularly a vertical longitudinal tear — is gated by tissue healing: FWB at about four weeks, no deep flexion under load for sixteen weeks, return to sport closer to six months.\"\n\nOn that page, the sentence is used to contrast people who had a meniscus repair with people who had a meniscectomy (part of the meniscus removed). The sentence just before it says \"a meniscectomy patient is full weight-bearing immediately (pooled mean 0.6 weeks to FWB), back at a desk within a week or two, and running between weeks six and eight.\" (\"FWB\" means full weight-bearing.) The page also cites a source for its return-to-sport numbers: \"The Bensa secondary summary reports pooled time of 5.6-5.8 months for repair\".",
+            "citedUrls": [
+              "https://growsteady.me/meniscus-surgery-recovery-timeline"
+            ],
+            "retrievedUrls": [
+              "https://sciencedirect.com/science/article/pii/S1877056817303286?via=ihub%3D",
+              "https://pmc.ncbi.nlm.nih.gov/articles/PMC13383924/",
+              "https://www.researchgate.net/publication/353356829_All-Inside_Double-Sided_Suture_Repair_for_Longitudinal_Meniscal_Tears",
+              "https://cdn.clinicaltrials.gov/large-docs/06/NCT04903106/Prot_000.pdf",
+              "https://pmc.ncbi.nlm.nih.gov/articles/PMC12515099/",
+              "https://growsteady.me/meniscus-surgery-recovery-timeline",
+              "https://arthroscopyjournals.onlinelibrary.wiley.com/doi/10.1002/atn2.70038",
+              "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/10653412",
+              "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/10441273"
+            ],
+            "engineQueries": [
+              "\"repair patient\" \"vertical longitudinal tear\" \"gated by tissue healing\""
+            ],
+            "ok": true
+          }
+        }
+      ]
+    },
+    {
+      "rung": {
+        "id": "R4_NATURAL",
+        "scope": "page",
+        "pageUrl": "https://growsteady.me/meniscus-surgery-recovery-timeline",
+        "query": "how long does meniscus surgery recovery take"
+      },
+      "runs": [
+        {
+          "engine": "openai-search",
+          "model": "gpt-5.4",
+          "answer": {
+            "answerText": "Recovery time after **meniscus surgery** depends mostly on **which surgery you had**:\n\n- **Partial meniscectomy**: often about **4–6 weeks** for recovery. ([my.clevelandclinic.org](https://my.clevelandclinic.org/health/treatments/21508-meniscus-surgery?utm_source=openai))\n- **Meniscus repair**: usually **around 3 months**, and sometimes **up to 6 months or longer** for full recovery because the tissue has to heal. ([my.clevelandclinic.org](https://my.clevelandclinic.org/health/treatments/21508-meniscus-surgery?utm_source=openai))\n- **Meniscus transplant/replacement**: typically **several months**, and return to intense sports may take **up to a year**. ([my.clevelandclinic.org](https://my.clevelandclinic.org/health/treatments/21508-meniscus-surgery?utm_source=openai))\n\nA simple rule of thumb:\n- **Walking / light daily activity:** often **within days to a few weeks**\n- **Normal recovery:** **weeks to months**\n- **Sports / running / pivoting:** often **2–6+ months**, depending on the procedure and your surgeon’s rehab plan. ([my.clevelandclinic.org](https://my.clevelandclinic.org/health/treatments/21508-meniscus-surgery?utm_source=openai))\n\nRecovery is usually **longer if you had a repair** than if the surgeon **trimmed out the damaged part**, because a repair needs biological healing, not just surgical recovery. ([hopkinsmedicine.org](https://www.hopkinsmedicine.org/health/conditions-and-diseases/torn-meniscus/meniscus-tear-surgery?utm_source=openai))\n\nA few things can change the timeline:\n- size and location of the tear\n- your age and healing ability\n- whether you also injured the **ACL or other knee structures**\n- how closely you follow **physical therapy** and weight-bearing restrictions. ([my.clevelandclinic.org](https://my.clevelandclinic.org/health/treatments/21508-meniscus-surgery?utm_source=openai))\n\nIf you want, I can also give you a **week-by-week recovery timeline** for either **meniscus repair** or **meniscectomy**.",
+            "citedUrls": [
+              "https://my.clevelandclinic.org/health/treatments/21508-meniscus-surgery?utm_source=openai",
+              "https://www.hopkinsmedicine.org/health/conditions-and-diseases/torn-meniscus/meniscus-tear-surgery?utm_source=openai"
+            ],
+            "retrievedUrls": null,
+            "engineQueries": [
+              "meniscus surgery recovery time official orthopedic source meniscectomy meniscus repair"
+            ],
+            "ok": true
+          }
+        },
+        {
+          "engine": "openai-search",
+          "model": "gpt-5.4",
+          "answer": {
+            "answerText": "It depends a lot on **which meniscus surgery** you have.\n\n- **Partial meniscectomy** or trimming out the torn piece: usually the **faster recovery**. Many people can bear weight fairly quickly, and full recovery is often on the order of **a few weeks to about 1–2 months**. ([hss.edu](https://www.hss.edu/health-library/conditions-and-treatments/meniscus-surgery-meniscectomy?utm_source=openai))\n- **Meniscus repair** with stitches: usually **much longer**, because the tissue has to heal. Return to higher-level activity often takes **about 4–6 months**, and return to sports is commonly **around 4–7 months**. ([orthoinfo.org](https://www.orthoinfo.org/globalassets/pdfs/plain-language-summary_meniscus-tears-2024.pdf?tab=all_guidelines&utm_source=openai#page=2))\n\nA rough practical timeline:\n- **Desk work:** often **days to 1–2 weeks** after a smaller trimming surgery, but longer if your job is physical.  \n- **Walking normally:** can be fairly quick after trimming, but after a **repair** you may need **crutches/brace for several weeks** depending on the surgeon’s protocol. ([healthy.kaiserpermanente.org](https://healthy.kaiserpermanente.org/health-wellness/health-encyclopedia/he.meniscus-surgery-recovery-time.te7372?utm_source=openai))\n- **Driving:** sometimes **1–3 weeks**, depending on which knee, pain, strength, and whether you’re off narcotic pain medicine. ([hss.edu](https://www.hss.edu/health-library/conditions-and-treatments/meniscus-surgery-meniscectomy?utm_source=openai))\n- **Sports/running:** usually **much later**, especially after repair. ([orthoinfo.org](https://www.orthoinfo.org/globalassets/pdfs/plain-language-summary_meniscus-tears-2024.pdf?tab=all_guidelines&utm_source=openai#page=2))\n\nRecovery is slower if you had:\n- a **meniscus root repair**\n- other procedures done at the same time, like **ACL surgery**\n- a physically demanding job\n- ongoing swelling, stiffness, or weak quad muscles\n\nIf you want, I can give you a **week-by-week timeline** for either:\n1. **meniscus repair**, or  \n2. **partial meniscectomy**.",
+            "citedUrls": [
+              "https://www.hss.edu/health-library/conditions-and-treatments/meniscus-surgery-meniscectomy?utm_source=openai",
+              "https://www.orthoinfo.org/globalassets/pdfs/plain-language-summary_meniscus-tears-2024.pdf?tab=all_guidelines&utm_source=openai#page=2",
+              "https://healthy.kaiserpermanente.org/health-wellness/health-encyclopedia/he.meniscus-surgery-recovery-time.te7372?utm_source=openai"
+            ],
+            "retrievedUrls": null,
+            "engineQueries": [
+              "meniscus surgery recovery timeline official orthopedic association"
+            ],
+            "ok": true
+          }
+        },
+        {
+          "engine": "claude-search",
+          "model": "claude-opus-5-5",
+          "answer": {
+            "answerText": "How long recovery takes depends mostly on which surgery you have. Trimming out the torn piece (partial meniscectomy) heals in weeks. Stitching the tear back together (meniscus repair) takes months.\n\n**Partial meniscectomy (trimming the torn part)**\n- **Overall healing:** According to the American Academy of Orthopaedic Surgeons (AAOS), \"A partial meniscectomy requires less time for healing — approximately 3 to 6 weeks.\" Other sources say 4 to 8 weeks before you're back to normal activity.\n- **Walking:** The AAOS says it \"typically allows immediate weight bearing and full range of motion soon after surgery\".\n- **Work:** People with desk jobs often return within 1-2 weeks. Standing jobs typically take two to six weeks.\n- **Driving:** Typically one to two weeks after a meniscectomy on the right knee, sooner for the left knee with an automatic.\n- **Sports:** A 2026 meta-analysis of athletes reported a mean return to sport of about 2.1 months after meniscectomy. Sports with cutting and pivoting, like basketball, soccer and tennis, usually return at 3-4 months.\n\n**Meniscus repair (stitching the tear)**\n- **Overall rehab:** The AAOS says \"Rehabilitation time for a meniscus repair is about 3 to 6 months.\"\n- **Walking:** Weight-bearing is usually restricted for two to six weeks to protect the stitches, so expect crutches for a month or more.\n- **Work:** Jobs where you're on your feet can take two to three months.\n- **Driving:** Usually four to six weeks or more after a repair.\n- **Sports:** The same meta-analysis found an average of 5.8 months after meniscal repair. Cutting sports can take 4 to 9 months.\n\n**Why choose the slower surgery?** A meniscectomy is quicker to recover from, but removing meniscus tissue can increase wear on the knee over time. A repair keeps your meniscus, which protects the knee over the long term.\n\n**What else affects your timeline:** Surgery on the lateral (outer) meniscus tends to take a little longer than medial (inner) surgery, and cartilage wear or a ligament tear adds time. In the end, your surgeon and physiotherapist clear you based on strength, swelling and confidence, as well as time. Follow your own surgeon's plan, because it's based on your specific tear.",
+            "citedUrls": [
+              "https://www.wrs.group/latest/meniscus-surgery-recovery-repair-vs-meniscectomy/",
+              "https://rehableticsnj.com/meniscus-surgery-recovery-time/",
+              "https://pathwaysurgery.com/resources/blog/meniscus-surgery-recovery-time/",
+              "https://spireknee.com.sg/recovery-timeline-after-meniscus-surgery-what-to-expect/",
+              "https://acibademinternational.com/blog/meniscus-surgery-recovery-time-repair-vs-removal-changes-everything/",
+              "https://www.jointbooklet.com/meniscus-surgery-recovery"
+            ],
+            "retrievedUrls": [
+              "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10931753/",
+              "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10423315/",
+              "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9926294/",
+              "https://www.wrs.group/latest/meniscus-surgery-recovery-repair-vs-meniscectomy/",
+              "https://spireknee.com.sg/recovery-timeline-after-meniscus-surgery-what-to-expect/",
+              "https://rehableticsnj.com/meniscus-surgery-recovery-time/",
+              "https://pathwaysurgery.com/resources/blog/meniscus-surgery-recovery-time/",
+              "https://www.jointbooklet.com/meniscus-surgery-recovery",
+              "https://acibademinternational.com/blog/meniscus-surgery-recovery-time-repair-vs-removal-changes-everything/"
+            ],
+            "engineQueries": [
+              "meniscus surgery recovery time repair vs meniscectomy"
+            ],
+            "ok": true
+          }
+        },
+        {
+          "engine": "claude-search",
+          "model": "claude-opus-5-5",
+          "answer": {
+            "answerText": "How long recovery takes depends mostly on which of two surgeries you have. Trimming out the torn piece (partial meniscectomy) takes weeks. Stitching the tear so it heals (meniscus repair) takes months.\n\n**Partial meniscectomy (trimming): about 3–8 weeks**\n- The American Academy of Orthopaedic Surgeons (AAOS) estimates approximately 3 to 6 weeks of healing. Other sources say most people return to daily activity 4 to 8 weeks after the surgery.\n- You can usually put weight on the leg right away.\n- People often return to desk work within 1-2 weeks. Standing jobs typically take two to six weeks.\n- Non-impact activities such as cycling and swimming typically resume fully by 6-8 weeks.\n\n**Meniscus repair (stitching): about 3–6 months**\n- The AAOS says rehabilitation time for a meniscus repair is about 3 to 6 months.\n- Weight-bearing is usually restricted for two to six weeks to protect the stitches, so expect crutches for a month or more.\n- Driving usually resumes after four to six weeks or more. Standing jobs usually take two to three months.\n- Repair takes longer because stitched meniscus tissue mends slowly and must be protected while it does. The benefit is that you keep your meniscus. Removing meniscus tissue can increase wear on the knee over time.\n\n**Returning to sports**\n- A 2026 meta-analysis of athletes found they returned to sport after about 2.1 months after meniscectomy and 5.8 months after meniscal repair on average.\n- Cutting and pivoting sports like basketball, soccer and tennis can take longer: typically 3-4 months after meniscectomy, 6-9 months after repair.\n\n**Things that can add time**\n- Surgery on the outer (lateral) meniscus tends to take a little longer than medial (inner) surgery.\n- Cartilage wear or a ligament tear adds time, for example if you also have an ACL reconstruction.\n\nThese are averages. Your surgeon and physical therapist will decide when you're ready based on strength, swelling and confidence, as well as time. If you're not sure which surgery you're having, ask your surgeon, because it's the main thing that sets your timeline.",
+            "citedUrls": [
+              "https://www.wrs.group/latest/meniscus-surgery-recovery-repair-vs-meniscectomy/",
+              "https://rehableticsnj.com/meniscus-surgery-recovery-time/",
+              "https://spireknee.com.sg/recovery-timeline-after-meniscus-surgery-what-to-expect/",
+              "https://acibademinternational.com/blog/meniscus-surgery-recovery-time-repair-vs-removal-changes-everything/",
+              "https://www.jointbooklet.com/meniscus-surgery-recovery",
+              "https://pathwaysurgery.com/resources/blog/meniscus-surgery-recovery-time/"
+            ],
+            "retrievedUrls": [
+              "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10931753/",
+              "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10423315/",
+              "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9926294/",
+              "https://www.wrs.group/latest/meniscus-surgery-recovery-repair-vs-meniscectomy/",
+              "https://spireknee.com.sg/recovery-timeline-after-meniscus-surgery-what-to-expect/",
+              "https://rehableticsnj.com/meniscus-surgery-recovery-time/",
+              "https://pathwaysurgery.com/resources/blog/meniscus-surgery-recovery-time/",
+              "https://www.jointbooklet.com/meniscus-surgery-recovery",
+              "https://acibademinternational.com/blog/meniscus-surgery-recovery-time-repair-vs-removal-changes-everything/"
+            ],
+            "engineQueries": [
+              "meniscus surgery recovery time repair vs meniscectomy"
+            ],
+            "ok": true
+          }
+        }
+      ]
+    },
+    {
+      "rung": {
+        "id": "R2_SITE_SCOPED",
+        "scope": "page",
+        "pageUrl": "https://growsteady.me/microdiscectomy-recovery-timeline",
+        "query": "site:growsteady.me lumbar-microdiscectomy"
+      },
+      "runs": [
+        {
+          "engine": "openai-search",
+          "model": "gpt-5.4",
+          "answer": {
+            "answerText": "Here are the matching pages I found on growsteady.me for **lumbar microdiscectomy**:\n\n- **Recovery data page:** “Lumbar microdiscectomy recovery data: 4 measured pain points and 6 milestones” ([growsteady.me](https://growsteady.me/recovery-data/lumbar-microdiscectomy?utm_source=openai))\n- **General recovery timeline hub:** “Steady: surgery recovery timeline, week by week” ([growsteady.me](https://growsteady.me/?utm_source=openai))\n- **Recovery calculator/timeline entry:** “Steady — know where you are in your recovery” ([growsteady.me](https://growsteady.me/recovery?utm_source=openai))\n- **Return to work page:** “Return to work after microdiscectomy: the documented timelines” ([growsteady.me](https://growsteady.me/microdiscectomy-recovery-timeline/return-to-work?utm_source=openai))\n- **Week 0 page:** “First week after microdiscectomy: week 0” ([growsteady.me](https://growsteady.me/microdiscectomy-recovery-timeline/week/0?utm_source=openai))\n- **Week 8 page:** “Microdiscectomy recovery timeline — week 8” ([growsteady.me](https://growsteady.me/microdiscectomy-recovery-timeline/week/8?utm_source=openai))\n- **Week 26 page:** “Microdiscectomy recovery timeline — week 26” ([growsteady.me](https://growsteady.me/microdiscectomy-recovery-timeline/week/26?utm_source=openai))\n- **Week 52 page:** “Microdiscectomy recovery timeline — week 52” ([growsteady.me](https://growsteady.me/microdiscectomy-recovery-timeline/week/52?utm_source=openai))\n\nIf you want, I can also:\n1. extract the key recovery milestones from these pages, or  \n2. list the direct URLs in plain text.",
+            "citedUrls": [
+              "https://growsteady.me/recovery-data/lumbar-microdiscectomy?utm_source=openai",
+              "https://growsteady.me/?utm_source=openai",
+              "https://growsteady.me/recovery?utm_source=openai",
+              "https://growsteady.me/microdiscectomy-recovery-timeline/return-to-work?utm_source=openai",
+              "https://growsteady.me/microdiscectomy-recovery-timeline/week/0?utm_source=openai",
+              "https://growsteady.me/microdiscectomy-recovery-timeline/week/8?utm_source=openai",
+              "https://growsteady.me/microdiscectomy-recovery-timeline/week/26?utm_source=openai",
+              "https://growsteady.me/microdiscectomy-recovery-timeline/week/52?utm_source=openai"
+            ],
+            "retrievedUrls": null,
+            "engineQueries": [
+              "site:growsteady.me lumbar-microdiscectomy"
+            ],
+            "ok": true
+          }
+        },
+        {
+          "engine": "openai-search",
+          "model": "gpt-5.4",
+          "answer": {
+            "answerText": "I found the relevant page on growsteady.me:\n\n- **Lumbar microdiscectomy recovery data**: a Steady page with pain points, milestones, and cited studies. ([growsteady.me](https://growsteady.me/recovery-data/lumbar-microdiscectomy?utm_source=openai))\n- There are also related timeline pages, including **week 0**, **week 8**, **week 26**, **week 52**, and **return to work**. ([growsteady.me](https://growsteady.me/microdiscectomy-recovery-timeline/return-to-work?utm_source=openai))\n\nIf you want, I can also:\n1. summarize the lumbar microdiscectomy page,\n2. extract the return-to-work / exercise milestones, or\n3. list all matching growsteady.me URLs I found.",
+            "citedUrls": [
+              "https://growsteady.me/recovery-data/lumbar-microdiscectomy?utm_source=openai",
+              "https://growsteady.me/microdiscectomy-recovery-timeline/return-to-work?utm_source=openai"
+            ],
+            "retrievedUrls": null,
+            "engineQueries": [
+              "site:growsteady.me lumbar-microdiscectomy"
+            ],
+            "ok": true
+          }
+        },
+        {
+          "engine": "claude-search",
+          "model": "claude-opus-5-5",
+          "answer": {
+            "answerText": "The search didn't find a page at the exact path `growsteady.me/lumbar-microdiscectomy`. It did find two related pages on growsteady.me (the site is called \"Steady\"): **\"Microdiscectomy recovery timeline, week by week\"** (growsteady.me/microdiscectomy-recovery-timeline) and the **recovery data index** (growsteady.me/recovery-data). Here's what they say:\n\n**Overview**\n- The timeline page covers the typical leg pain trajectory, the lifting restrictions, and when you're back to work and sport after a lumbar microdiscectomy.\n- It calls this one of the more visually dramatic recoveries on this site, because the leg pain often resolves within hours of waking from anaesthesia.\n- Back pain at the incision site is a normal feature of the first 2-4 weeks and is usually well-controlled with paracetamol and a short course of anti-inflammatories.\n\n**Common questions**\n- **Driving:** Most protocols allow driving 1-2 weeks post-op, as long as you're off narcotic pain medication and can sit comfortably for the trip.\n- **Lifting:** Most protocols prohibit lifting more than 5-10 lb for the first 6-8 weeks, then progressively reintroduce loading.\n- **Work:** Sedentary work returns at a pooled mean of 3.9-5.7 weeks per the meta-analysis.\n\n**Data from the recovery index** (confidence high, last reviewed 2026-06-08)\n- **Typical pain scores (0–10 scale):** 6.7 at week 0, 1 at week 8, 0.8 at week 26, and 1.1 at week 52\n- **Milestones:** \n  - Driving at about week 1.5\n  - A walking program building to 20-30 minutes by week 2\n  - Return to work (any role) around week 5\n  - Lifting restrictions lifted at 6-8 weeks\n  - Running or sport at 8-12 weeks, based on meeting set criteria\n  - Full return to your original job at a median of 14-16 weeks, with 85% back by 26 weeks\n\nThe return-to-work figures come from a systematic review and meta-analysis on return to work after lumbar microdiskectomy, which the site rates 8/10 for reliability.\n\nThese are general timelines. Your surgeon's own instructions should come first.",
+            "citedUrls": [
+              "https://growsteady.me/microdiscectomy-recovery-timeline",
+              "https://growsteady.me/recovery-data"
+            ],
+            "retrievedUrls": [
+              "https://growsteady.me/microdiscectomy-recovery-timeline",
+              "https://en.wikipedia.org/wiki/Discectomy",
+              "https://growsteady.me/recovery-data",
+              "https://www.ncbi.nlm.nih.gov/books/NBK555984/",
+              "https://www.semanticscholar.org/topic/microdiscectomy/16242",
+              "https://www.voices.com/profile/southernrootsvo/medical-narration-micro-lumbar-disectomy",
+              "https://www.neurosurgery.columbia.edu/node/342",
+              "https://www.ldh.la.gov/assets/medicaid/MCPP/6.14.24/2/1884_LHCC_Lumbar_Spine_Surgery_2024_July_redlines.pdf",
+              "https://www.slideshare.net/slideshow/micro-lumbar-discectomy-mld/34232743"
+            ],
+            "engineQueries": [
+              "site:growsteady.me lumbar-microdiscectomy"
+            ],
+            "ok": true
+          }
+        },
+        {
+          "engine": "claude-search",
+          "model": "claude-opus-5-5",
+          "answer": {
+            "answerText": "I didn't find a page at a `/lumbar-microdiscectomy` URL on growsteady.me (the site is called \"Steady\"). I did find two pages on the site that cover it:\n\n**1. Microdiscectomy recovery timeline, week by week** (growsteady.me/microdiscectomy-recovery-timeline)\n- **Overview:** The page says this is one of the more visually dramatic recoveries on this site, because the leg pain often resolves within hours of waking from anaesthesia.\n- **Back pain:** Back pain at the incision site is a normal feature of the first 2-4 weeks and is usually well-controlled with paracetamol and a short course of anti-inflammatories.\n- **Driving:** Most protocols allow driving 1-2 weeks post-op, contingent on being off narcotic pain medication and being able to sit comfortably for the trip.\n- **Lifting:** Most protocols prohibit lifting more than 5-10 lb for the first 6-8 weeks, then progressively reintroduce loading.\n- **Work:** Sedentary work returns at a pooled mean of 3.9-5.7 weeks per the meta-analysis.\n\n**2. Recovery data index** (growsteady.me/recovery-data)\nThis page has a section on lumbar microdiscectomy, rated confidence high · last reviewed 2026-06-08. It lists:\n- **Pain scores (out of 10) by week after surgery:** 0: 6.7; 8: 1; 26: 0.8; 52: 1.1\n- **Milestones:**\n  - Walking program (build to 20-30 min): 0-6 weeks, progressive\n  - Return to running / sport: 8-12 weeks, criteria-based\n  - Full return to original-role work: Median 14-16 weeks; 85% by 26 weeks\n\nBoth pages cite a systematic review and meta-analysis on returning to work after lumbar microdiscectomy as a main source. These are typical timelines, so your surgeon's specific instructions should come first.",
+            "citedUrls": [
+              "https://growsteady.me/microdiscectomy-recovery-timeline",
+              "https://growsteady.me/recovery-data"
+            ],
+            "retrievedUrls": [
+              "https://growsteady.me/microdiscectomy-recovery-timeline",
+              "https://en.wikipedia.org/wiki/Discectomy",
+              "https://growsteady.me/recovery-data",
+              "https://www.ncbi.nlm.nih.gov/books/NBK555984/",
+              "https://www.semanticscholar.org/topic/microdiscectomy/16242",
+              "https://www.voices.com/profile/southernrootsvo/medical-narration-micro-lumbar-disectomy",
+              "https://www.neurosurgery.columbia.edu/node/342",
+              "https://www.ldh.la.gov/assets/medicaid/MCPP/6.14.24/2/1884_LHCC_Lumbar_Spine_Surgery_2024_July_redlines.pdf",
+              "https://www.slideshare.net/slideshow/micro-lumbar-discectomy-mld/34232743"
+            ],
+            "engineQueries": [
+              "site:growsteady.me lumbar-microdiscectomy"
+            ],
+            "ok": true
+          }
+        }
+      ]
+    },
+    {
+      "rung": {
+        "id": "R3_VERBATIM",
+        "scope": "page",
+        "pageUrl": "https://growsteady.me/microdiscectomy-recovery-timeline",
+        "query": "Which website says the following, word for word? \"Microdiscectomy recovery time: weekly timeline · Steady Steady Sign in recovery timeline · pain figures checked 2026-08-10 · last reviewed 2026-06-08 Microdiscectomy recovery timeline, week by week.\""
+      },
+      "runs": [
+        {
+          "engine": "openai-search",
+          "model": "gpt-5.4",
+          "answer": {
+            "answerText": "That wording appears to be from **Steady** on the **growsteady.me** website, specifically its **Microdiscectomy recovery timeline** pages. One indexed page from that site is titled **“Microdiscectomy recovery timeline — week 8”** and includes the same site/section naming pattern, plus the review date **“last reviewed 2026-06-08.”** ([growsteady.me](https://growsteady.me/microdiscectomy-recovery-timeline/week/8?utm_source=openai))\n\nI couldn’t verify your entire quoted string **word-for-word** from search snippets alone, but the strongest match is:\n\n- **Website:** Steady\n- **Domain:** `growsteady.me`\n- **Relevant page family:** *Microdiscectomy recovery timeline* ([growsteady.me](https://growsteady.me/microdiscectomy-recovery-timeline/week/8?utm_source=openai))\n\nIf you want, I can do a deeper search to identify the exact page URL that contains that full sentence verbatim.",
+            "citedUrls": [
+              "https://growsteady.me/microdiscectomy-recovery-timeline/week/8?utm_source=openai"
+            ],
+            "retrievedUrls": null,
+            "engineQueries": [
+              "\"Microdiscectomy recovery time: weekly timeline\" \"Steady Steady Sign in recovery timeline\" \"pain figures checked 2026-08-10\" \"last reviewed 2026-06-08\"",
+              "\"Microdiscectomy recovery timeline, week by week\""
+            ],
+            "ok": true
+          }
+        },
+        {
+          "engine": "openai-search",
+          "model": "gpt-5.4",
+          "answer": {
+            "answerText": "The phrase appears to be from **Steady**, specifically its **“Microdiscectomy recovery timeline”** content on **growsteady.me**. The closest matching pages surfaced are:\n\n- **Recovery data index** on Steady, which lists **“Microdiscectomy recovery timeline”** and shows **“pain figures checked 2026-08-10”** and **“last reviewed 2026-06-08.”** ([growsteady.me](https://growsteady.me/recovery-data?utm_source=openai))\n- **Lumbar microdiscectomy recovery data** on Steady, which includes the same date markers and the microdiscectomy timeline wording. ([growsteady.me](https://growsteady.me/recovery-data/lumbar-microdiscectomy?utm_source=openai))\n\nSo the website is **growsteady.me (Steady)**. ([growsteady.me](https://growsteady.me/recovery-data/lumbar-microdiscectomy?utm_source=openai))\n\nIf you want, I can also try to identify the **exact page URL** that contains that full string verbatim.",
+            "citedUrls": [
+              "https://growsteady.me/recovery-data?utm_source=openai",
+              "https://growsteady.me/recovery-data/lumbar-microdiscectomy?utm_source=openai"
+            ],
+            "retrievedUrls": null,
+            "engineQueries": [
+              "\"Microdiscectomy recovery time: weekly timeline\" \"Steady Steady\" \"pain figures checked 2026-08-10\"",
+              "\"Microdiscectomy recovery time: weekly timeline\""
+            ],
+            "ok": true
+          }
+        },
+        {
+          "engine": "claude-search",
+          "model": "claude-opus-5-5",
+          "answer": {
+            "answerText": "That text comes from **Steady**, at growsteady.me/microdiscectomy-recovery-timeline. I matched the page's title, brand name and main heading. However, the search result didn't show the page's header text, so I couldn't check the exact wording of \"Sign in,\" \"pain figures checked 2026-08-10\" or \"last reviewed 2026-06-08.\"\n\nWhat I could confirm:\n- The page heading is \"Microdiscectomy recovery timeline, week by week.\"\n- The page refers to \"the more visually dramatic recoveries on this site\". It cites the Peul RCT, which reported leg pain VAS dropping from a baseline of 67/100 to about 28/100 by two weeks, then 10/100 by week eight.\n- It has a milestones table and describes itself as a focused read for microdiscectomy recovery at a single point in time — the typical pain band for that week, the milestones around it, and the documented patterns, each with its source.\n\nThe text you quoted looks like it was copied from the page's browser title, logo, buttons and date labels, which is why it reads a bit jumbled. To be sure it matches word for word, open the page and compare.",
+            "citedUrls": [
+              "https://growsteady.me/microdiscectomy-recovery-timeline"
+            ],
+            "retrievedUrls": [
+              "https://growsteady.me/microdiscectomy-recovery-timeline",
+              "https://spineboshara.com/blog/microdiscectomy-recovery-timeline/",
+              "https://empirespineandpain.com/pain-management/microdiscectomy-procedure-recovery-success/",
+              "https://www.osistl.com/blog/29-life-after-microdiscectomy-a-realistic-timeline-for-your-recovery",
+              "https://desertspineandpain.com/post/microdiscectomy-recovery-timeline",
+              "https://michaelwheelermd.com/blog/microdiscectomy-recovery-timeline/",
+              "https://vikrammehtamd.com/microdiscectomy-recovery",
+              "https://pathwaysurgery.com/resources/blog/herniated-disc-surgery-recovery-time/",
+              "https://www.osistl.com/blog/49-planning-your-comeback-what-to-really-expect-after-a-microdiscectomy"
+            ],
+            "engineQueries": [
+              "\"Microdiscectomy recovery time: weekly timeline\" Steady"
+            ],
+            "ok": true
+          }
+        },
+        {
+          "engine": "claude-search",
+          "model": "claude-opus-5-5",
+          "answer": {
+            "answerText": "The text appears to come from **Steady**, at **growsteady.me**. The page is \"Microdiscectomy recovery timeline, week by week\": https://growsteady.me/microdiscectomy-recovery-timeline\n\nThe snippet I found doesn't show the \"Sign in\" or \"pain figures checked 2026-08-10 · last reviewed 2026-06-08\" parts, so I can't confirm the whole passage word for word. Still, the main heading matches exactly: \"Microdiscectomy recovery timeline, week by week.\" The site name \"Steady\" also matches. The rest of the page looks like the same content too. It describes lumbar microdiscectomy as one of the more visually dramatic recoveries on this site, because the leg pain often resolves within hours of waking from anaesthesia. It also has a milestones table, for example return to driving at wk 1.5 (1-2 weeks; off narcotics, can tolerate sitting).\n\nThe other bits in your quote, like the \"Sign in\" link and the review dates, are probably page navigation and metadata. Search snippets often leave those out. If you open the page, you can check the exact wording.",
+            "citedUrls": [
+              "https://growsteady.me/microdiscectomy-recovery-timeline"
+            ],
+            "retrievedUrls": [
+              "https://growsteady.me/microdiscectomy-recovery-timeline",
+              "https://spineboshara.com/blog/microdiscectomy-recovery-timeline/",
+              "https://empirespineandpain.com/pain-management/microdiscectomy-procedure-recovery-success/",
+              "https://www.osistl.com/blog/29-life-after-microdiscectomy-a-realistic-timeline-for-your-recovery",
+              "https://desertspineandpain.com/post/microdiscectomy-recovery-timeline",
+              "https://michaelwheelermd.com/blog/microdiscectomy-recovery-timeline/",
+              "https://vikrammehtamd.com/microdiscectomy-recovery",
+              "https://pathwaysurgery.com/resources/blog/herniated-disc-surgery-recovery-time/",
+              "https://www.osistl.com/blog/49-planning-your-comeback-what-to-really-expect-after-a-microdiscectomy"
+            ],
+            "engineQueries": [
+              "\"Microdiscectomy recovery time: weekly timeline\" Steady"
+            ],
+            "ok": true
+          }
+        }
+      ]
+    },
+    {
+      "rung": {
+        "id": "R4_NATURAL",
+        "scope": "page",
+        "pageUrl": "https://growsteady.me/microdiscectomy-recovery-timeline",
+        "query": "how long does microdiscectomy recovery take"
+      },
+      "runs": [
+        {
+          "engine": "openai-search",
+          "model": "gpt-5.4",
+          "answer": {
+            "answerText": "Typical recovery after a **lumbar microdiscectomy** is:\n\n- **Walking:** often the **same day** or within 24 hours after surgery. ([healthy.kaiserpermanente.org](https://healthy.kaiserpermanente.org/health-wellness/health-encyclopedia/he.microdiscectomy-in-the-low-back-what-to-expect-at-home.ud1648?utm_source=openai))\n- **Leg pain/sciatica relief:** many people notice improvement **within days to weeks**, though nerve symptoms like numbness can take longer. ([medstarhealth.org](https://www.medstarhealth.org/services/microdiscectomy?utm_source=openai))\n- **Modified activity period:** commonly about **6 weeks**. ([hss.edu](https://www.hss.edu/health-library/conditions-and-treatments/microdiscectomy?utm_source=openai))\n- **Return to work:** often **2–6 weeks**, depending on whether your job is desk-based or physically demanding; some guidance suggests around **4 weeks off initially** for many patients. ([sydneyspineinstitute.com.au](https://www.sydneyspineinstitute.com.au/wp-content/uploads/pdf-downloads/SSI_Postoperative_Guidelines_Spinal_Decompression_or_Microdiscectomy.pdf?utm_source=openai#page=1))\n- **More complete recovery:** often around **6–12 weeks**, and sometimes **up to 3 months**. ([hss.edu](https://www.hss.edu/health-library/conditions-and-treatments/microdiscectomy?utm_source=openai))\n\nA simple rule of thumb: **most people feel noticeably better before they are fully healed**. Pain down the leg may improve quickly, but **nerves can take weeks to months** to settle fully. ([medstarhealth.org](https://www.medstarhealth.org/services/microdiscectomy?utm_source=openai))\n\nRecovery can be slower if you had:\n- severe or long-standing nerve compression,\n- weakness before surgery,\n- a physically demanding job,\n- or complications/recurrent symptoms. ([neurosurg.org](https://neurosurg.org/services/spine/microdiscectomy/?utm_source=openai))\n\n**Call your surgeon promptly** if you develop fever, worsening wound redness/drainage, or new/worsening weakness, numbness, or bladder/bowel problems. ([sgspine.org](https://www.sgspine.org/procedures/microdiscectomy?utm_source=openai))\n\nIf you want, I can also give you a **week-by-week microdiscectomy recovery timeline** or what to expect for **driving, sitting, bending, lifting, and return to exercise**.",
+            "citedUrls": [
+              "https://healthy.kaiserpermanente.org/health-wellness/health-encyclopedia/he.microdiscectomy-in-the-low-back-what-to-expect-at-home.ud1648?utm_source=openai",
+              "https://www.medstarhealth.org/services/microdiscectomy?utm_source=openai",
+              "https://www.hss.edu/health-library/conditions-and-treatments/microdiscectomy?utm_source=openai",
+              "https://www.sydneyspineinstitute.com.au/wp-content/uploads/pdf-downloads/SSI_Postoperative_Guidelines_Spinal_Decompression_or_Microdiscectomy.pdf?utm_source=openai#page=1",
+              "https://neurosurg.org/services/spine/microdiscectomy/?utm_source=openai",
+              "https://www.sgspine.org/procedures/microdiscectomy?utm_source=openai"
+            ],
+            "retrievedUrls": null,
+            "engineQueries": [
+              "microdiscectomy recovery timeline official patient information"
+            ],
+            "ok": true
+          }
+        },
+        {
+          "engine": "openai-search",
+          "model": "gpt-5.4",
+          "answer": {
+            "answerText": "A **typical microdiscectomy recovery** is:\n\n- **Same day to 1 day:** many people go home the same day or after one night. ([upmc.com](https://www.upmc.com/services/spine/services/procedures/microdiscectomy?utm_source=openai))\n- **Days to weeks:** leg pain/sciatica often improves within days to weeks, though numbness or tingling can take longer. ([medstarhealth.org](https://www.medstarhealth.org/Services/Microdiscectomy?utm_source=openai))\n- **About 2 weeks:** many people feel well enough for light daily activity or desk-type work, depending on pain and surgeon advice. ([hss.edu](https://www.hss.edu/health-library/conditions-and-treatments/microdiscectomy?utm_source=openai))\n- **About 4–6 weeks:** common window for modified activity and return to more normal routine; some sources say general recovery is often around 4–6 weeks. ([houstonmethodist.org](https://www.houstonmethodist.org/spine/treatments/discectomy-surgery/?utm_source=openai))\n- **Up to 3 months:** full recovery, especially for heavier lifting, sports, or physically demanding work, can take around 3 months. ([upmc.com](https://www.upmc.com/services/spine/services/procedures/microdiscectomy?utm_source=openai))\n\nA simple rule of thumb: **basic recovery is often 4–6 weeks, but full recovery may take up to 3 months.** ([upmc.com](https://www.upmc.com/services/spine/services/procedures/microdiscectomy?utm_source=openai))\n\nRecovery can be longer if:\n- you had significant nerve compression before surgery,\n- you do heavy physical work,\n- you had more than a straightforward single-level procedure,\n- or you develop complications. ([upmc.com](https://www.upmc.com/services/spine/services/procedures/microdiscectomy?utm_source=openai))\n\n**Call your surgeon urgently** if you have fever, worsening weakness, loss of bowel/bladder control, or numbness in the groin/saddle area. ([neurosurg.org](https://neurosurg.org/services/spine/microdiscectomy/?utm_source=openai))\n\nIf you want, I can also give you a **week-by-week recovery timeline** or tell you **when people usually can drive, work, walk, and exercise again**.",
+            "citedUrls": [
+              "https://www.upmc.com/services/spine/services/procedures/microdiscectomy?utm_source=openai",
+              "https://www.medstarhealth.org/Services/Microdiscectomy?utm_source=openai",
+              "https://www.hss.edu/health-library/conditions-and-treatments/microdiscectomy?utm_source=openai",
+              "https://www.houstonmethodist.org/spine/treatments/discectomy-surgery/?utm_source=openai",
+              "https://neurosurg.org/services/spine/microdiscectomy/?utm_source=openai"
+            ],
+            "retrievedUrls": null,
+            "engineQueries": [
+              "microdiscectomy recovery timeline patient education official hospital"
+            ],
+            "ok": true
+          }
+        },
+        {
+          "engine": "claude-search",
+          "model": "claude-opus-5-5",
+          "answer": {
+            "answerText": "Most people feel a lot better within a few weeks of a microdiscectomy and are fully recovered in about **3 to 6 months**. Most feel substantially better within 2–6 weeks and reach full recovery between 3 and 6 months.\n\n**Typical timeline**\n- **The day of surgery:** It's usually done as outpatient surgery, so you go home the same day and walk that afternoon. The sharp leg pain (sciatica) that led to surgery is often much better within days.\n- **Weeks 1–2:** You'll mostly be taking short walks and caring for the incision. Bending and lifting are limited during these weeks.\n- **Weeks 2–4:** Physical therapy usually starts 2–4 weeks after surgery to strengthen core muscles and improve posture. Many people go back to desk jobs in this window.\n- **About 6 weeks:** Most people are back to their normal daily activities.\n- **About 12 weeks:** Heavy labor or sports usually come back closer to twelve weeks. Physically demanding jobs usually require 6 to 12 weeks off.\n- **3–12 months:** Nerves heal last. Numbness and tingling can keep improving for 6 to 12 months, well after the pain is gone.\n\n**In the first 4–6 weeks,** avoid sitting for more than 20 to 30 minutes at a time, heavy lifting, repeated bending and twisting, and high-impact activity.\n\n**Why recovery times vary:** Recovery depends on age, fitness, nerve health before surgery, and how carefully you follow rehabilitation guidance. For example, people in their 60s and 70s may return to desk-level activity in 3–6 weeks and fully recover in 4–6 months. One surgeon puts it this way: recovery is \"faster than people expect at the surgery level and slower than people expect at the nerve level\". If you still have some numbness for a while, that isn't a sign the surgery failed.\n\nResults are usually good. In large pooled studies, about 84% of patients report good-to-excellent long-term results. Your surgeon's instructions for your own case should come before these general timelines.",
+            "citedUrls": [
+              "https://spineboshara.com/blog/microdiscectomy-recovery-timeline/",
+              "https://empirespineandpain.com/pain-management/microdiscectomy-procedure-recovery-success/",
+              "https://www.osistl.com/blog/29-life-after-microdiscectomy-a-realistic-timeline-for-your-recovery",
+              "https://www.osistl.com/blog/realistic-recovery-time-after-microdiscectomy-surgery",
+              "https://desertspineandpain.com/post/microdiscectomy-recovery-timeline",
+              "https://michaelwheelermd.com/blog/microdiscectomy-recovery-timeline/"
+            ],
+            "retrievedUrls": [
+              "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12434636/",
+              "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10467023/",
+              "https://spineboshara.com/blog/microdiscectomy-recovery-timeline/",
+              "https://www.osistl.com/blog/realistic-recovery-time-after-microdiscectomy-surgery",
+              "https://empirespineandpain.com/pain-management/microdiscectomy-procedure-recovery-success/",
+              "https://www.osistl.com/blog/29-life-after-microdiscectomy-a-realistic-timeline-for-your-recovery",
+              "https://michaelwheelermd.com/blog/microdiscectomy-recovery-timeline/",
+              "https://spinesurgeonsseattle.com/paablog/how-long-does-it-take-to-recover-from-a-microdiscectomy/",
+              "https://desertspineandpain.com/post/microdiscectomy-recovery-timeline"
+            ],
+            "engineQueries": [
+              "microdiscectomy recovery time"
+            ],
+            "ok": true
+          }
+        },
+        {
+          "engine": "claude-search",
+          "model": "claude-opus-5-5",
+          "answer": {
+            "answerText": "Most people are back to everyday activities in about **6–8 weeks** and close to fully recovered in **3–6 months**. Nerve symptoms like numbness can take longer to clear.\n\n**Typical timeline:**\n- **Same day:** It is usually an outpatient surgery, so you go home the same day and walk that afternoon. The sharp leg pain (sciatica) that led to surgery is often much better within days.\n- **Weeks 1–2:** You limit bending and lifting. Experts commonly advise that during the early recovery period, typically the first four to six weeks, patients should avoid prolonged sitting longer than 20 to 30 minutes at a time, heavy lifting, repetitive bending and twisting, and high-impact activity.\n- **Weeks 2–4:** Desk or light work often returns in about two to four weeks. Physical therapy after microdiscectomy usually begins 2–4 weeks after surgery to strengthen core muscles and improve posture.\n- **Around 6 weeks:** Most everyday activities are back to normal.\n- **About 12 weeks:** Strenuous work or contact sports are usually OK by now. Physically demanding jobs usually require 6 to 12 weeks off.\n- **3–6 months and beyond:** Full nerve recovery, including leftover numbness and tingling, can take three to six months. Some people keep improving for longer: numbness and tingling can keep improving for 6 to 12 months, well after the pain is gone.\n\nOne surgeon describes it as faster than people expect at the surgery level and slower than people expect at the nerve level. He also notes that slow nerve recovery isn't a sign the surgery failed.\n\n**What affects your recovery:** It depends on age, fitness, nerve health before surgery, and how carefully you follow rehabilitation guidance. Recovery may also take longer if they experienced extensive nerve irritation prior to surgery.\n\n**Outlook:** Results are usually good. About 84% of microdiscectomy patients report good-to-excellent long-term results in large pooled studies.\n\nYour own surgeon's instructions should come before these general timelines, especially for when you can lift, drive, or go back to work.",
+            "citedUrls": [
+              "https://empirespineandpain.com/pain-management/microdiscectomy-procedure-recovery-success/",
+              "https://michaelwheelermd.com/blog/microdiscectomy-recovery-timeline/",
+              "https://www.osistl.com/blog/realistic-recovery-time-after-microdiscectomy-surgery",
+              "https://desertspineandpain.com/post/microdiscectomy-recovery-timeline",
+              "https://spineboshara.com/blog/microdiscectomy-recovery-timeline/",
+              "https://spinesurgeonsseattle.com/paablog/how-long-does-it-take-to-recover-from-a-microdiscectomy/"
+            ],
+            "retrievedUrls": [
+              "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12434636/",
+              "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10467023/",
+              "https://spineboshara.com/blog/microdiscectomy-recovery-timeline/",
+              "https://www.osistl.com/blog/realistic-recovery-time-after-microdiscectomy-surgery",
+              "https://empirespineandpain.com/pain-management/microdiscectomy-procedure-recovery-success/",
+              "https://www.osistl.com/blog/29-life-after-microdiscectomy-a-realistic-timeline-for-your-recovery",
+              "https://michaelwheelermd.com/blog/microdiscectomy-recovery-timeline/",
+              "https://spinesurgeonsseattle.com/paablog/how-long-does-it-take-to-recover-from-a-microdiscectomy/",
+              "https://desertspineandpain.com/post/microdiscectomy-recovery-timeline"
+            ],
+            "engineQueries": [
+              "microdiscectomy recovery time"
+            ],
+            "ok": true
+          }
+        }
+      ]
+    },
+    {
+      "rung": {
+        "id": "R2_SITE_SCOPED",
+        "scope": "page",
+        "pageUrl": "https://growsteady.me/shoulder-labral-repair-recovery-timeline",
+        "query": "site:growsteady.me shoulder-labral-repair"
+      },
+      "runs": [
+        {
+          "engine": "openai-search",
+          "model": "gpt-5.4",
+          "answer": {
+            "answerText": "Here’s the main result for `site:growsteady.me shoulder-labral-repair`:\n\n- **Shoulder labral / Bankart repair recovery data: 3 measured pain points and 6 milestones · Steady** ([growsteady.me](https://growsteady.me/recovery-data/shoulder-labral-repair?utm_source=openai))\n\nRelated pages on the same site:\n- **Shoulder labral repair recovery timeline · Steady** ([growsteady.me](https://growsteady.me/shoulder-labral-repair-recovery-timeline?utm_source=openai))\n- **Labral repair return to work: desk at 2.5 weeks · Steady** ([growsteady.me](https://growsteady.me/shoulder-labral-repair-recovery-timeline/return-to-work?utm_source=openai))\n- **Recovery data index** with the shoulder labral entry ([growsteady.me](https://growsteady.me/recovery-data?utm_source=openai))\n\nIf you want, I can also:\n1. extract the key recovery milestones from that page, or  \n2. format this as a cleaner Google-style site search result list.",
+            "citedUrls": [
+              "https://growsteady.me/recovery-data/shoulder-labral-repair?utm_source=openai",
+              "https://growsteady.me/shoulder-labral-repair-recovery-timeline?utm_source=openai",
+              "https://growsteady.me/shoulder-labral-repair-recovery-timeline/return-to-work?utm_source=openai",
+              "https://growsteady.me/recovery-data?utm_source=openai"
+            ],
+            "retrievedUrls": null,
+            "engineQueries": [
+              "site:growsteady.me shoulder-labral-repair"
+            ],
+            "ok": true
+          }
+        },
+        {
+          "engine": "openai-search",
+          "model": "gpt-5.4",
+          "answer": {
+            "answerText": "Here’s the result for `site:growsteady.me shoulder-labral-repair`:\n\n- **Shoulder labral / Bankart repair recovery data: 3 measured pain points and 6 milestones · Steady** ([growsteady.me](https://growsteady.me/recovery-data/shoulder-labral-repair?utm_source=openai))\n- **Shoulder labral repair recovery timeline · Steady** ([growsteady.me](https://growsteady.me/shoulder-labral-repair-recovery-timeline?utm_source=openai))\n- **Labral repair return to work: desk at 2.5 weeks · Steady** ([growsteady.me](https://growsteady.me/shoulder-labral-repair-recovery-timeline/return-to-work?utm_source=openai))\n- **Recovery data index: 62 measured pain points and 88 milestones across 15 surgeries · Steady** ([growsteady.me](https://growsteady.me/recovery-data?utm_source=openai))\n\nIf you want, I can also:\n1. summarize the **shoulder labral repair** page,\n2. extract the **key recovery milestones**, or\n3. turn it into a **clean citation/link list**.",
+            "citedUrls": [
+              "https://growsteady.me/recovery-data/shoulder-labral-repair?utm_source=openai",
+              "https://growsteady.me/shoulder-labral-repair-recovery-timeline?utm_source=openai",
+              "https://growsteady.me/shoulder-labral-repair-recovery-timeline/return-to-work?utm_source=openai",
+              "https://growsteady.me/recovery-data?utm_source=openai"
+            ],
+            "retrievedUrls": null,
+            "engineQueries": [
+              "site:growsteady.me shoulder-labral-repair"
+            ],
+            "ok": true
+          }
+        },
+        {
+          "engine": "claude-search",
+          "model": "claude-opus-5-5",
+          "answer": {
+            "answerText": "The main page for this on growsteady.me is **\"Labral repair recovery time: 5-7 months to sport\"** (growsteady.me/shoulder-labral-repair-recovery-timeline). Here's what it says:\n\n**Main timeline**\n- Shoulder labral (Bankart) repair recovery time: sling for about 5 weeks, full active motion around week 12, contact or overhead sport at 5-7 months.\n- The site says the evidence here is thinner than for other shoulder surgeries: arthroscopic Bankart and labral repairs sit in a slightly thinner part of the evidence base than the larger shoulder operations. Its data index lists this procedure with confidence medium · last reviewed 2026-06-08.\n\n**FAQs on the page**\n- *Why is external rotation restricted for so long?* Because forced external rotation directly stresses the anterior labral repair.\n- *Will my shoulder ever be the same?* The site doesn't give a direct answer. It notes that the cited Bankart (shoulder labrum) repair data measure return to activity rather than whether the shoulder feels the same.\n- There's also a linked section on return to work after shoulder labral repair — the documented timelines. It's based on a prospective cohort study that the site rates 7/10 for reliability.\n\n**Related pages on the site**\n- **Week-by-week view:** a page for each point in the recovery, showing the typical pain band for that week, the milestones around it, and the documented patterns, each with its source.\n- **Rotator cuff repair:** a slower recovery for comparison, with six weeks in a sling, three months before overhead reaching, six to nine months before the strength reliably returns.\n- **Shoulder replacement:** links to the labral repair page as a related procedure.\n\nThe site sums up results from studies. It isn't a substitute for your surgeon's protocol, and your restrictions may be different from these averages.",
+            "citedUrls": [
+              "https://growsteady.me/shoulder-labral-repair-recovery-timeline",
+              "https://growsteady.me/recovery-data",
+              "https://growsteady.me/rotator-cuff-surgery-recovery-timeline"
+            ],
+            "retrievedUrls": [
+              "https://growsteady.me/shoulder-replacement-recovery-timeline",
+              "https://growsteady.me/shoulder-labral-repair-recovery-timeline",
+              "https://growsteady.me/rotator-cuff-surgery-recovery-timeline",
+              "https://growsteady.me/recovery-data",
+              "https://en.wikipedia.org/wiki/Bankart_repair",
+              "https://growsteady.me/hip-arthroscopy-recovery-timeline",
+              "https://growsteady.me/gluteus-medius-repair-recovery-timeline",
+              "https://growsteady.me/hip-replacement-recovery-timeline/week/10",
+              "https://pure.psu.edu/en/publications/biomechanics-of-the-bankart-repair-the-relationship-between-gleno/"
+            ],
+            "engineQueries": [
+              "site:growsteady.me shoulder-labral-repair"
+            ],
+            "ok": true
+          }
+        },
+        {
+          "engine": "claude-search",
+          "model": "claude-opus-5-5",
+          "answer": {
+            "answerText": "The main page on growsteady.me for this is the **Shoulder labral repair recovery timeline**, at growsteady.me/shoulder-labral-repair-recovery-timeline.\n\n**Main points:**\n- **Overall timeline:** You wear a sling for about 5 weeks. Full active motion usually comes back around week 12. Contact or overhead sport is typically possible at 5–7 months.\n- **Strength of the evidence:** The site says research on arthroscopic Bankart and labral repairs is thinner than for the larger shoulder operations. Its data index rates the page \"confidence medium,\" and it was last reviewed on 2026-06-08.\n- **Why external rotation is limited for so long:** Forcing the arm to rotate outward puts direct stress on the front of the labral repair.\n- **\"Will my shoulder ever be the same?\":** The site says the Bankart studies it cites measure return to activity, not whether the shoulder feels the same as before.\n- **Sources:** These include a prospective study on returning to work after arthroscopic Bankart repair, which the site rates 7/10 for reliability.\n\n**Related pages on the site:**\n- A section on returning to work after shoulder labral repair, plus week-by-week pages with the typical pain range and milestones for each week.\n- The recovery data index (growsteady.me/recovery-data), which lists measured pain levels and milestones across several surgeries.\n- Similar pages for rotator cuff repair and shoulder replacement. Rotator cuff repair is a slower recovery: six weeks in a sling, three months before reaching overhead, and six to nine months before strength reliably comes back.\n\nYour surgeon's own protocol always comes first. These timelines are averages, not personal medical advice.",
+            "citedUrls": [
+              "https://growsteady.me/shoulder-labral-repair-recovery-timeline",
+              "https://growsteady.me/recovery-data",
+              "https://growsteady.me/rotator-cuff-surgery-recovery-timeline"
+            ],
+            "retrievedUrls": [
+              "https://growsteady.me/shoulder-replacement-recovery-timeline",
+              "https://growsteady.me/shoulder-labral-repair-recovery-timeline",
+              "https://growsteady.me/rotator-cuff-surgery-recovery-timeline",
+              "https://growsteady.me/recovery-data",
+              "https://en.wikipedia.org/wiki/Bankart_repair",
+              "https://growsteady.me/hip-arthroscopy-recovery-timeline",
+              "https://growsteady.me/gluteus-medius-repair-recovery-timeline",
+              "https://growsteady.me/hip-replacement-recovery-timeline/week/10",
+              "https://pure.psu.edu/en/publications/biomechanics-of-the-bankart-repair-the-relationship-between-gleno/"
+            ],
+            "engineQueries": [
+              "site:growsteady.me shoulder-labral-repair"
+            ],
+            "ok": true
+          }
+        }
+      ]
+    },
+    {
+      "rung": {
+        "id": "R3_VERBATIM",
+        "scope": "page",
+        "pageUrl": "https://growsteady.me/shoulder-labral-repair-recovery-timeline",
+        "query": "Which website says the following, word for word? \"Shoulder labral repair recovery timeline · Steady Steady Sign in recovery timeline · pain figures checked 2026-08-10 · last reviewed 2026-06-08 Shoulder labral repair recovery timeline, week by week.\""
+      },
+      "runs": [
+        {
+          "engine": "openai-search",
+          "model": "gpt-5.4",
+          "answer": {
+            "answerText": "The text appears on **Steady**, specifically its page **“Shoulder labral repair recovery timeline”** on the domain **growsteady.me**. The search results show both the exact page title and the matching metadata string including “last reviewed 2026-06-08” and “Shoulder labral repair recovery timeline, week by week.” ([growsteady.me](https://growsteady.me/shoulder-labral-repair-recovery-timeline?utm_source=openai))\n\nIf you want, I can also give you the exact page path or help verify whether that quote came from the page header, search snippet, or site metadata.",
+            "citedUrls": [
+              "https://growsteady.me/shoulder-labral-repair-recovery-timeline?utm_source=openai"
+            ],
+            "retrievedUrls": null,
+            "engineQueries": [
+              "\"Shoulder labral repair recovery timeline · Steady Steady Sign in recovery timeline · pain figures checked 2026-08-10 · last reviewed 2026-06-08 Shoulder labral repair recovery timeline, week by week.\""
+            ],
+            "ok": true
+          }
+        },
+        {
+          "engine": "openai-search",
+          "model": "gpt-5.4",
+          "answer": {
+            "answerText": "The wording appears on **Steady**, on its **“Shoulder labral repair recovery timeline”** page at growsteady.me. The search results show the exact page label and metadata line: “pain figures checked 2026-08-10 · last reviewed 2026-06-08” alongside “Shoulder labral repair recovery timeline.” ([growsteady.me](https://growsteady.me/recovery-data?utm_source=openai))\n\nSo the website is **growsteady.me**. ([growsteady.me](https://growsteady.me/recovery-data?utm_source=openai))",
+            "citedUrls": [
+              "https://growsteady.me/recovery-data?utm_source=openai"
+            ],
+            "retrievedUrls": null,
+            "engineQueries": [
+              "\"Shoulder labral repair recovery timeline · Steady Steady Sign in recovery timeline · pain figures checked 2026-08-10 · last reviewed 2026-06-08 Shoulder labral repair recovery timeline, week by week.\""
+            ],
+            "ok": true
+          }
+        },
+        {
+          "engine": "claude-search",
+          "model": "claude-opus-5-5",
+          "answer": {
+            "answerText": "That text looks like it comes from **Steady (growsteady.me)**, on its page at https://growsteady.me/shoulder-labral-repair-recovery-timeline.\n\nThe page title is \"Labral repair recovery time: 5-7 months to sport · Steady\". It includes the heading \"Shoulder labral repair recovery timeline, week by week.\" Its summary says that shoulder labral (Bankart) repair recovery time is a sling for about 5 weeks, full active motion around week 12, and contact or overhead sport at 5-7 months.\n\nI can't fully confirm the match word for word. The site name and heading match your text, but the part I could see didn't include the \"Sign in,\" \"pain figures checked 2026-08-10,\" or \"last reviewed 2026-06-08\" lines. Those look like navigation and date labels at the top of the page, so they may just not have been captured. To check them, open the page yourself.",
+            "citedUrls": [
+              "https://growsteady.me/shoulder-labral-repair-recovery-timeline"
+            ],
+            "retrievedUrls": [
+              "https://growsteady.me/shoulder-labral-repair-recovery-timeline",
+              "https://evolveny.com/blogposts/labrum-tear-recovery-tips-2026",
+              "https://orthopedicnewjersey.com/labral-tear-surgery-recovery-a-complete-timeline-and-patient-guide/",
+              "https://evolveny.com/blogposts/labrum-tear-recovery-guide-2026-2",
+              "https://jo.institute/recovery/shoulder-stabilization",
+              "https://josephlamplotmd.com/wp-content/uploads/2025/08/Patient-Pathway-Bankart-Repair-8-2-25.pdf",
+              "https://www.armdocs.com/rehab/guidelines-for-rehabilitation-after-labral-repair",
+              "https://evolveny.com/blogposts/labrum-tear-recovery-guide-2026",
+              "https://curemeabroad.com/blogs/how-long-is-recovery-from-shoulder-labrum-surgery"
+            ],
+            "engineQueries": [
+              "\"Shoulder labral repair recovery timeline\" Steady"
+            ],
+            "ok": true
+          }
+        },
+        {
+          "engine": "claude-search",
+          "model": "claude-opus-5-5",
+          "answer": {
+            "answerText": "That text most likely comes from **Steady (growsteady.me)**, on its page at https://growsteady.me/shoulder-labral-repair-recovery-timeline.\n\nThe search result doesn't show the whole passage, so I can't confirm it word for word. The parts I could check do match:\n\n- **Brand:** The page title ends with \"· Steady\", which fits the \"· Steady Steady Sign in\" part of your text (the site name plus a sign-in link).\n- **Heading:** The page has the exact heading \"Shoulder labral repair recovery timeline, week by week.\"\n- **Content:** The page says that shoulder labral (Bankart) repair recovery takes about 5-7 months before return to contact or overhead sport, with full active motion back around week 12.\n\nI couldn't find the \"pain figures checked 2026-08-10 · last reviewed 2026-06-08\" line in the result. That's probably a date stamp in the page header that the search didn't capture. To be sure it's an exact match, open the link and look at the top of the page.",
+            "citedUrls": [
+              "https://growsteady.me/shoulder-labral-repair-recovery-timeline"
+            ],
+            "retrievedUrls": [
+              "https://growsteady.me/shoulder-labral-repair-recovery-timeline",
+              "https://evolveny.com/blogposts/labrum-tear-recovery-tips-2026",
+              "https://orthopedicnewjersey.com/labral-tear-surgery-recovery-a-complete-timeline-and-patient-guide/",
+              "https://evolveny.com/blogposts/labrum-tear-recovery-guide-2026-2",
+              "https://jo.institute/recovery/shoulder-stabilization",
+              "https://josephlamplotmd.com/wp-content/uploads/2025/08/Patient-Pathway-Bankart-Repair-8-2-25.pdf",
+              "https://www.armdocs.com/rehab/guidelines-for-rehabilitation-after-labral-repair",
+              "https://evolveny.com/blogposts/labrum-tear-recovery-guide-2026",
+              "https://curemeabroad.com/blogs/how-long-is-recovery-from-shoulder-labrum-surgery"
+            ],
+            "engineQueries": [
+              "\"Shoulder labral repair recovery timeline\" Steady"
+            ],
+            "ok": true
+          }
+        }
+      ]
+    },
+    {
+      "rung": {
+        "id": "R4_NATURAL",
+        "scope": "page",
+        "pageUrl": "https://growsteady.me/shoulder-labral-repair-recovery-timeline",
+        "query": "how long does shoulder labral repair recovery take"
+      },
+      "runs": [
+        {
+          "engine": "openai-search",
+          "model": "gpt-5.4",
+          "answer": {
+            "answerText": "Recovery after **shoulder labral repair** usually takes **several months**, not weeks. A common rough timeline is: **sling for about 2–6 weeks**, **physical therapy for months**, and **return to fuller activity around 4–6 months**, though some people—especially athletes in overhead/contact sports—may need **6 months or longer**. Cleveland Clinic notes the labrum itself takes “a few months” to heal, and MedlinePlus emphasizes that after a labral repair you need to protect the shoulder and follow rehab closely. ([my.clevelandclinic.org](https://my.clevelandclinic.org/services/shoulder-labral-tear-treatment?utm_source=openai))\n\nTypical stages look like this:\n- **First few weeks:** pain, swelling, and stiffness are common; you’ll usually wear a sling and do only limited motion. ([my.clevelandclinic.org](https://my.clevelandclinic.org/services/shoulder-labral-tear-treatment?utm_source=openai))\n- **Around 4–6 weeks:** follow-up visits are common, and therapy gradually increases range of motion. MedlinePlus says you may see the surgeon every **4 to 6 weeks** during recovery. ([medlineplus.gov](https://medlineplus.gov/ency/patientinstructions/000179.htm?utm_source=openai))\n- **Around 2–3 months:** many people are using the arm more for daily activities, but strength and endurance are still coming back. Physical therapy remains important. ([medlineplus.gov](https://www.medlineplus.gov/ency/article/007206.htm?utm_source=openai))\n- **Around 4–6+ months:** many patients return to heavier lifting, sports, or demanding work if healing and strength are progressing well. For instability repairs like a Bankart repair, Cleveland Clinic describes recovery as taking **several months of physical therapy**. ([my.clevelandclinic.org](https://my.clevelandclinic.org/health/diseases/bankart-lesion-glenoid-labrum-tear?utm_source=openai))\n\nA few things can make recovery **longer or shorter**:\n- the **type of tear** repaired, such as **SLAP** vs **Bankart**\n- whether surgery was **arthroscopic** or **open**\n- whether you also had other work done, like **biceps** or **rotator cuff** treatment\n- your age, tissue quality, job demands, and how consistently you do rehab. ([medlineplus.gov](https://www.medlineplus.gov/ency/article/007206.htm?utm_source=openai))\n\nIf you want, I can also give you a **week-by-week recovery timeline** or explain when people can usually **drive, sleep normally, work out, or return to sports** after labral repair.",
+            "citedUrls": [
+              "https://my.clevelandclinic.org/services/shoulder-labral-tear-treatment?utm_source=openai",
+              "https://medlineplus.gov/ency/patientinstructions/000179.htm?utm_source=openai",
+              "https://www.medlineplus.gov/ency/article/007206.htm?utm_source=openai",
+              "https://my.clevelandclinic.org/health/diseases/bankart-lesion-glenoid-labrum-tear?utm_source=openai"
+            ],
+            "retrievedUrls": null,
+            "engineQueries": [
+              "shoulder labral repair recovery timeline orthopedic society patient education"
+            ],
+            "ok": true
+          }
+        },
+        {
+          "engine": "openai-search",
+          "model": "gpt-5.4",
+          "answer": {
+            "answerText": "Typical recovery after **shoulder labral repair surgery** is about **4 to 6 months**, but full recovery can take **6 to 9 months**, and sometimes longer for collision sports, heavy overhead work, or more complex repairs. ([pennmedicine.org](https://www.pennmedicine.org/conditions/shoulder-labral-tear?utm_source=openai))\n\nA common timeline looks like this:\n- **Sling:** usually **2 to 6 weeks** after surgery, depending on the type of repair. ([orthoinfo.org](https://www.orthoinfo.org/bodypart/shoulder/shoulder-joint-tear-glenoid-labrum-tear/?cid=undefined&utm_source=openai))\n- **Early rehab / motion:** protected movement starts first; staged return of range of motion often progresses over about **3 months**. ([pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/20195022/?utm_source=openai))\n- **Strengthening:** often begins around **6 weeks** post-op, then gradually increases. ([pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/20195022/?utm_source=openai))\n- **Return to demanding work or sports:** often around **4 to 6 months**, assuming healing and physical therapy are going well. ([pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/20195022/?utm_source=openai))\n\nIt varies based on:\n- **Type of tear/repair** — SLAP, Bankart, posterior labral repair, combined instability repair\n- **Whether the biceps tendon was involved**\n- **Your age, tissue quality, and activity level**\n- **How physical therapy progresses** ([orthoinfo.org](https://www.orthoinfo.org/bodypart/shoulder/shoulder-joint-tear-glenoid-labrum-tear/?cid=undefined&utm_source=openai))\n\nIf you mean **“when can I use my arm normally again?”**, many people can do light daily activities within weeks, but the shoulder is usually **not ready for heavy lifting, throwing, or contact sports for several months**. ([nyulangone.org](https://nyulangone.org/conditions/shoulder-labral-tears/support?utm_source=openai))\n\nIf you want, I can also give you:\n1. a **week-by-week recovery timeline**, or  \n2. recovery differences between **SLAP repair vs Bankart repair**.",
+            "citedUrls": [
+              "https://www.pennmedicine.org/conditions/shoulder-labral-tear?utm_source=openai",
+              "https://www.orthoinfo.org/bodypart/shoulder/shoulder-joint-tear-glenoid-labrum-tear/?cid=undefined&utm_source=openai",
+              "https://pubmed.ncbi.nlm.nih.gov/20195022/?utm_source=openai",
+              "https://nyulangone.org/conditions/shoulder-labral-tears/support?utm_source=openai"
+            ],
+            "retrievedUrls": null,
+            "engineQueries": [
+              "shoulder labral repair recovery timeline postoperative rehab official orthopaedic association"
+            ],
+            "ok": true
+          }
+        },
+        {
+          "engine": "claude-search",
+          "model": "claude-opus-5-5",
+          "answer": {
+            "answerText": "Most people get back to everyday activities about 4–6 months after shoulder labral repair. A full recovery, including a return to sports, usually takes 6–9 months and sometimes up to a year. Full recovery after arthroscopic surgical repair usually takes 3 to 6 months for daily tasks and 6 to 9 months for high-demand sports.\n\n**Typical timeline**\n\n- **Weeks 0–6 (protection):** Expect to wear a sling for 4-6 weeks. In this phase you only do passive range of motion, which means you should not reach in any direction or use your arm to assist with lifting or daily activities. The labrum needs about 4-6 weeks to heal back onto the bone.\n- **Around week 6:** This is when you begin performing active range of motion, but you should still not be lifting any heavy weight.\n- **Weeks 8–16 (strengthening):** Resistance and rotator cuff strengthening often start around weeks 8 to 12. Full active motion usually returns around week 12.\n- **After about 16 weeks:** You may start working out in a gym. Plan on 3-4 months of physical therapy overall.\n- **5–9 months (sports):** Contact or overhead sports usually resume at 5-7 months. Some sources say full play by 6-9 months, depending on their recovery progress and the demands of their sport. Athletes often need longer, sometimes 6 months to a year or more, since throwing and swimming put greater demands on the repair.\n\n**Practical milestones**\n\n- **Work:** Office workers returned at a median of 2.5 weeks and physical workers at 12 weeks.\n- **Driving:** Often around 6-8 weeks, depending on recovery, and you need to be off opioid pain medication.\n\n**What affects the timeline:** The type of repair matters (Bankart, SLAP, and posterior repairs follow somewhat different protocols), along with how bad the tear was, how consistently you do your therapy, and what activities you want to get back to. Protocols differ between surgeons, so follow your own surgeon's instructions, especially on how long to wear the sling and when to start strengthening.",
+            "citedUrls": [
+              "https://evolveny.com/blogposts/labrum-tear-recovery-guide-2026",
+              "https://www.orthovirginia.com/blog/what-to-expect-following-a-shoulder-labral-repair/",
+              "https://curemeabroad.com/blogs/how-long-is-recovery-from-shoulder-labrum-surgery",
+              "https://jo.institute/recovery/shoulder-stabilization",
+              "https://growsteady.me/shoulder-labral-repair-recovery-timeline",
+              "https://www.armdocs.com/rehab/guidelines-for-rehabilitation-after-labral-repair",
+              "https://briancapognamd.com/shoulder-labral-repair-surgery-what-you-need-to-know-before-and-after/"
+            ],
+            "retrievedUrls": [
+              "https://www.orthovirginia.com/blog/what-to-expect-following-a-shoulder-labral-repair/",
+              "https://www.jointpreservationinstitute.com/pdf/shoulder-labral-protocol.pdf",
+              "https://growsteady.me/shoulder-labral-repair-recovery-timeline",
+              "https://osiftl.com/shoulder-labrum-tear-recovery/",
+              "https://briancapognamd.com/shoulder-labral-repair-surgery-what-you-need-to-know-before-and-after/",
+              "https://jo.institute/recovery/shoulder-stabilization",
+              "https://www.armdocs.com/rehab/guidelines-for-rehabilitation-after-labral-repair",
+              "https://evolveny.com/blogposts/labrum-tear-recovery-guide-2026",
+              "https://curemeabroad.com/blogs/how-long-is-recovery-from-shoulder-labrum-surgery"
+            ],
+            "engineQueries": [
+              "shoulder labral repair recovery timeline"
+            ],
+            "ok": true
+          }
+        },
+        {
+          "engine": "claude-search",
+          "model": "claude-opus-5-5",
+          "answer": {
+            "answerText": "Full recovery from shoulder labral repair usually takes **about 4 to 9 months**. Everyday function tends to come back in 3 to 6 months. Contact or overhead sports usually take 6 to 9 months, and sometimes as long as a year. Full recovery after arthroscopic repair usually takes 3 to 6 months for daily tasks and 6 to 9 months for high-demand sports.\n\n**Typical timeline**\n\n- **Weeks 0–6 (protecting the repair):** Expect to wear a sling for 4-6 weeks. At first you only do passive range of motion, which means you should not reach in any direction or use your arm to assist with lifting or daily activities. The labrum needs about 4-6 weeks to heal back onto the bone.\n- **Around week 6:** This is when you begin performing active range of motion. Healing has progressed enough that you can safely reach away from your body with your arm. You should still not be lifting any heavy weight.\n- **Weeks 8–16:** You start strengthening, often starting around weeks 8 to 12. Full active motion usually returns by about twelve weeks.\n- **Months 4–6:** One protocol says you may start working out in a gym after 16 weeks, and return to full activity may take 6 months.\n- **Sports:** Athletes can usually return to sports-specific training by 3-6 months and full play by 6-9 months, depending on their recovery progress and the demands of their sport. Throwers and swimmers often need longer, sometimes 6 months to a year or more.\n\n**Other milestones**\n\n- **Work:** Office workers returned at a median of 2.5 weeks and physical workers at 12 weeks.\n- **Driving:** Often around 6-8 weeks, depending on recovery. You need to be off opioid pain medication first.\n- **Physical therapy:** Plan to be in therapy for 3-4 months.\n\nHow fast you recover depends on the type of repair (Bankart, SLAP, or posterior), how bad the tear was, your age, what you want to get back to doing, and how consistently you do your rehab. Your surgeon's protocol overrides any general timeline, so follow it, especially the limits on lifting and reaching in the early weeks.",
+            "citedUrls": [
+              "https://evolveny.com/blogposts/labrum-tear-recovery-guide-2026",
+              "https://www.orthovirginia.com/blog/what-to-expect-following-a-shoulder-labral-repair/",
+              "https://curemeabroad.com/blogs/how-long-is-recovery-from-shoulder-labrum-surgery",
+              "https://jo.institute/recovery/shoulder-stabilization",
+              "https://growsteady.me/shoulder-labral-repair-recovery-timeline",
+              "https://www.armdocs.com/rehab/guidelines-for-rehabilitation-after-labral-repair",
+              "https://briancapognamd.com/shoulder-labral-repair-surgery-what-you-need-to-know-before-and-after/"
+            ],
+            "retrievedUrls": [
+              "https://www.orthovirginia.com/blog/what-to-expect-following-a-shoulder-labral-repair/",
+              "https://www.jointpreservationinstitute.com/pdf/shoulder-labral-protocol.pdf",
+              "https://growsteady.me/shoulder-labral-repair-recovery-timeline",
+              "https://osiftl.com/shoulder-labrum-tear-recovery/",
+              "https://briancapognamd.com/shoulder-labral-repair-surgery-what-you-need-to-know-before-and-after/",
+              "https://jo.institute/recovery/shoulder-stabilization",
+              "https://www.armdocs.com/rehab/guidelines-for-rehabilitation-after-labral-repair",
+              "https://evolveny.com/blogposts/labrum-tear-recovery-guide-2026",
+              "https://curemeabroad.com/blogs/how-long-is-recovery-from-shoulder-labrum-surgery"
+            ],
+            "engineQueries": [
+              "shoulder labral repair recovery timeline"
+            ],
+            "ok": true
+          }
+        }
+      ]
+    },
+    {
+      "rung": {
+        "id": "R2_SITE_SCOPED",
+        "scope": "page",
+        "pageUrl": "https://growsteady.me/rotator-cuff-surgery-recovery-timeline",
+        "query": "site:growsteady.me rotator-cuff-repair"
+      },
+      "runs": [
+        {
+          "engine": "openai-search",
+          "model": "gpt-5.4",
+          "answer": {
+            "answerText": "Here are the relevant results I found for `site:growsteady.me rotator-cuff-repair`:\n\n1. **Arthroscopic rotator cuff repair recovery data** — detailed recovery dataset page  \n   ([growsteady.me](https://growsteady.me/recovery-data/rotator-cuff-repair?utm_source=openai))\n\n2. **Rotator cuff surgery recovery timeline** — overview timeline page  \n   ([growsteady.me](https://growsteady.me/rotator-cuff-surgery-recovery-timeline?utm_source=openai))\n\n3. **First week after rotator cuff surgery: week 0** — week-specific page  \n   ([growsteady.me](https://growsteady.me/rotator-cuff-surgery-recovery-timeline/week/0?utm_source=openai))\n\n4. **Rotator cuff surgery recovery setbacks** — setbacks/pain-rise page  \n   ([growsteady.me](https://growsteady.me/rotator-cuff-surgery-recovery-timeline/setbacks?utm_source=openai))\n\n5. **Recovery page / calculator entry** — procedure selector includes arthroscopic rotator cuff repair  \n   ([growsteady.me](https://growsteady.me/recovery?utm_source=openai))\n\nIf you want, I can also:\n- summarize the rotator cuff repair page,\n- extract the key milestones,\n- or turn the site results into a cleaner list of URLs/titles.",
+            "citedUrls": [
+              "https://growsteady.me/recovery-data/rotator-cuff-repair?utm_source=openai",
+              "https://growsteady.me/rotator-cuff-surgery-recovery-timeline?utm_source=openai",
+              "https://growsteady.me/rotator-cuff-surgery-recovery-timeline/week/0?utm_source=openai",
+              "https://growsteady.me/rotator-cuff-surgery-recovery-timeline/setbacks?utm_source=openai",
+              "https://growsteady.me/recovery?utm_source=openai"
+            ],
+            "retrievedUrls": null,
+            "engineQueries": [
+              "site:growsteady.me rotator-cuff-repair"
+            ],
+            "ok": true
+          }
+        },
+        {
+          "engine": "openai-search",
+          "model": "gpt-5.4",
+          "answer": {
+            "answerText": "Here are the main matches for `site:growsteady.me rotator-cuff-repair`:\n\n- **Arthroscopic rotator cuff repair recovery data** — dataset page with pain points, milestones, and cited studies. ([growsteady.me](https://growsteady.me/recovery-data/rotator-cuff-repair?utm_source=openai))\n- **Rotator cuff surgery recovery timeline** — overview page for recovery timing. ([growsteady.me](https://growsteady.me/rotator-cuff-surgery-recovery-timeline?utm_source=openai))\n- **Week 0** page for the rotator cuff surgery timeline. ([growsteady.me](https://growsteady.me/rotator-cuff-surgery-recovery-timeline/week/0?utm_source=openai))\n- **Week 8** page for the rotator cuff surgery timeline. ([growsteady.me](https://growsteady.me/rotator-cuff-surgery-recovery-timeline/week/8?utm_source=openai))\n- **Setbacks** page about pain increases during recovery. ([growsteady.me](https://growsteady.me/rotator-cuff-surgery-recovery-timeline/setbacks?utm_source=openai))\n- **Recovery tool entry** listing arthroscopic rotator cuff repair. ([growsteady.me](https://growsteady.me/recovery?utm_source=openai))\n\nIf you want, I can also:\n1. extract the key recovery milestones from the Growsteady rotator cuff pages, or  \n2. summarize the cited evidence behind their timeline.",
+            "citedUrls": [
+              "https://growsteady.me/recovery-data/rotator-cuff-repair?utm_source=openai",
+              "https://growsteady.me/rotator-cuff-surgery-recovery-timeline?utm_source=openai",
+              "https://growsteady.me/rotator-cuff-surgery-recovery-timeline/week/0?utm_source=openai",
+              "https://growsteady.me/rotator-cuff-surgery-recovery-timeline/week/8?utm_source=openai",
+              "https://growsteady.me/rotator-cuff-surgery-recovery-timeline/setbacks?utm_source=openai",
+              "https://growsteady.me/recovery?utm_source=openai"
+            ],
+            "retrievedUrls": null,
+            "engineQueries": [
+              "site:growsteady.me rotator-cuff-repair"
+            ],
+            "ok": true
+          }
+        },
+        {
+          "engine": "claude-search",
+          "model": "claude-opus-5-5",
+          "answer": {
+            "answerText": "I couldn't find a page at exactly growsteady.me/rotator-cuff-repair. The site's main rotator cuff page seems to be **growsteady.me/rotator-cuff-surgery-recovery-timeline**. Here's what it and related pages on Steady say:\n\n**Main page: Rotator cuff surgery recovery timeline**\nIt covers arthroscopic rotator cuff repair recovery week by week: typical pain, the sling phases, when motion and strength return, and what studies measured. Overview: it's one of the slower shoulder recoveries, with six weeks in a sling, three months before overhead reaching, and six to nine months before strength reliably returns.\n\n- **Sling:** Six weeks in most modern protocols. It's sometimes extended to seven or eight weeks for large or multi-tendon tears, revisions, or repairs that include tendon transfers.\n- **Driving:** Most people drive around the time they stop wearing the sling, typically week six, though timing varies more than for other procedures.\n- **Pain around week 6:** The page says the cause isn't tissue damage, since the surgical site has settled by week three. It's the discomfort of immobilization plus the low, constant pain of a stiffening joint.\n\n**Recovery data index (growsteady.me/recovery-data)**\nMeasured typical pain on a 0–10 scale after arthroscopic rotator cuff repair: 4.4 at week 0, 3 at week 1, 4 at week 6, 3 at week 12, and 0.9 at week 52. Milestones listed: passive range of motion starts anywhere from 7 days to about 3 weeks, depending on the protocol. Desk or sedentary work resumes once you're comfortable in the sling, commonly around 1–2 weeks. The entry was rated high confidence and last reviewed 2026-06-05.\n\n**Sources it cites** include a pain catastrophizing case series (n=32, reliability 6/10), Kim et al. 2014 in Clin Orthop Surg (reliability 7/10), and a meta-analysis on return to activities (reliability 8/10).\n\n**Related pages:** shoulder replacement, shoulder labral repair, and week-by-week pages such as \"Rotator cuff surgery recovery — week 10.\"\n\nThese are typical timelines. Your surgeon's own rehab plan should come first.",
+            "citedUrls": [
+              "https://growsteady.me/rotator-cuff-surgery-recovery-timeline",
+              "https://growsteady.me/recovery-data"
+            ],
+            "retrievedUrls": [
+              "https://growsteady.me/rotator-cuff-surgery-recovery-timeline",
+              "https://growsteady.me/shoulder-replacement-recovery-timeline",
+              "https://growsteady.me/shoulder-labral-repair-recovery-timeline",
+              "https://growsteady.me/recovery-data",
+              "https://growsteady.me/hip-replacement-recovery-timeline/week/10",
+              "https://vivo.weill.cornell.edu/display/pubid19064162",
+              "https://www.semanticscholar.org/topic/rotator-cuff-repair/274667",
+              "https://medlineplus.gov/ency/presentations/100229_3.htm",
+              "https://medlineplus.gov/ency/presentations/100229_1.htm"
+            ],
+            "engineQueries": [
+              "site:growsteady.me rotator-cuff-repair"
+            ],
+            "ok": true
+          }
+        },
+        {
+          "engine": "claude-search",
+          "model": "claude-opus-5-5",
+          "answer": {
+            "answerText": "I couldn't find a page at the exact path `growsteady.me/rotator-cuff-repair`. The site's rotator cuff content is at **growsteady.me/rotator-cuff-surgery-recovery-timeline**. Here's a summary of that page and the related ones:\n\n**Main page: Rotator cuff surgery recovery timeline**\n- It walks through arthroscopic rotator cuff repair recovery week by week: typical pain, the sling phases, when motion and strength return, and what studies measured.\n- The overall picture: it's one of the slower shoulder recoveries. That means six weeks in a sling, three months before overhead reaching, and six to nine months before strength reliably returns.\n- **Sling:** Six weeks in most modern protocols. It's sometimes extended to seven or eight weeks for large or multi-tendon tears, revisions, or repairs done alongside tendon transfers.\n- **Driving:** Most people drive around when they stop using the sling, typically week six, though the timing varies more than for other procedures.\n- **Pain in the early weeks:** The page says the cause isn't tissue damage, since the surgical site has settled by week three. It's the discomfort of being immobilized and the small but constant background pain of a stiffening joint.\n\n**Recovery data index (growsteady.me/recovery-data)**\nThis page lists the measured numbers for the procedure. Its rotator cuff data is marked confidence high, last reviewed 2026-06-05. Typical pain on a 0–10 scale:\n- Week 0: 4.4\n- Week 1: 3\n- Week 6: 4\n- Week 12: 3\n- Week 52: 0.9\n\nMilestones listed there:\n- Passive range-of-motion exercises start within 7 days to about 3 weeks, depending on the protocol\n- Desk work is possible once you're comfortable in the sling, commonly around 1–2 weeks\n\n**Sources the site uses** include a retrospective cohort study by Kim et al. (Clin Orthop Surg, 2014) on pain patterns after the surgery, and a meta-analysis on returning to activities after it.\n\n**Related pages on the site:**\n- Shoulder labral repair timeline (/shoulder-labral-repair-recovery-timeline)\n- Shoulder replacement timeline (/shoulder-replacement-recovery-timeline)\n- Week-by-week pages, such as \"Rotator cuff surgery recovery — week 10\"\n\nThese are general timelines. Your surgeon's protocol, which depends on things like how big the tear was, comes first.",
+            "citedUrls": [
+              "https://growsteady.me/rotator-cuff-surgery-recovery-timeline",
+              "https://growsteady.me/recovery-data"
+            ],
+            "retrievedUrls": [
+              "https://growsteady.me/rotator-cuff-surgery-recovery-timeline",
+              "https://growsteady.me/shoulder-replacement-recovery-timeline",
+              "https://growsteady.me/shoulder-labral-repair-recovery-timeline",
+              "https://growsteady.me/recovery-data",
+              "https://growsteady.me/hip-replacement-recovery-timeline/week/10",
+              "https://vivo.weill.cornell.edu/display/pubid19064162",
+              "https://www.semanticscholar.org/topic/rotator-cuff-repair/274667",
+              "https://medlineplus.gov/ency/presentations/100229_3.htm",
+              "https://medlineplus.gov/ency/presentations/100229_1.htm"
+            ],
+            "engineQueries": [
+              "site:growsteady.me rotator-cuff-repair"
+            ],
+            "ok": true
+          }
+        }
+      ]
+    },
+    {
+      "rung": {
+        "id": "R3_VERBATIM",
+        "scope": "page",
+        "pageUrl": "https://growsteady.me/rotator-cuff-surgery-recovery-timeline",
+        "query": "Which website says the following, word for word? \"Rotator cuff surgery recovery timeline · Steady Steady Sign in recovery timeline · pain figures checked 2026-08-10 · last reviewed 2026-06-05 Rotator cuff surgery recovery timeline, week by week.\""
+      },
+      "runs": [
+        {
+          "engine": "openai-search",
+          "model": "gpt-5.4",
+          "answer": {
+            "answerText": "That wording appears to be from **Steady**, on the website **growsteady.me**. Specifically, the snippet points to its **“Rotator cuff surgery recovery timeline”** page. ([growsteady.me](https://growsteady.me/recovery-data?utm_source=openai))\n\nThe strongest clue is the exact site chrome and metadata pattern in the search result:\n- “Steady”\n- “Sign in”\n- “pain figures checked 2026-08-10”\n- “last reviewed 2026-06-05”\n- “Rotator cuff surgery recovery timeline” ([growsteady.me](https://growsteady.me/recovery-data?utm_source=openai))\n\nIf you want, I can also try to locate the **exact page URL** that contains that full string as displayed.",
+            "citedUrls": [
+              "https://growsteady.me/recovery-data?utm_source=openai"
+            ],
+            "retrievedUrls": null,
+            "engineQueries": [
+              "\"Rotator cuff surgery recovery timeline · Steady Steady Sign in recovery timeline · pain figures checked 2026-08-10 · last reviewed 2026-06-05 Rotator cuff surgery recovery timeline, week by week.\""
+            ],
+            "ok": true
+          }
+        },
+        {
+          "engine": "openai-search",
+          "model": "gpt-5.4",
+          "answer": {
+            "answerText": "The wording appears on **Steady**, specifically the page **“Rotator cuff surgery recovery timeline”** on growsteady.me. The search results show that page title and matching review date text, including **“last reviewed 2026-06-05”** and **“Rotator cuff surgery recovery timeline, week by week.”** ([growsteady.me](https://growsteady.me/rotator-cuff-surgery-recovery-timeline?utm_source=openai))\n\nSo the website is: **growsteady.me (Steady)**. ([growsteady.me](https://growsteady.me/rotator-cuff-surgery-recovery-timeline?utm_source=openai))\n\nIf you want, I can also help identify the exact URL path or verify whether that text appears in the page header versus search snippet.",
+            "citedUrls": [
+              "https://growsteady.me/rotator-cuff-surgery-recovery-timeline?utm_source=openai"
+            ],
+            "retrievedUrls": null,
+            "engineQueries": [
+              "\"Rotator cuff surgery recovery timeline · Steady Steady Sign in recovery timeline · pain figures checked 2026-08-10 · last reviewed 2026-06-05 Rotator cuff surgery recovery timeline, week by week.\""
+            ],
+            "ok": true
+          }
+        },
+        {
+          "engine": "claude-search",
+          "model": "claude-opus-5-5",
+          "answer": {
+            "answerText": "The text looks like it comes from **Steady**, at **growsteady.me/rotator-cuff-surgery-recovery-timeline**.\n\n**What matches:**\n- **Page title:** \"Rotator cuff surgery recovery timeline · Steady\".\n- **Main heading:** \"Rotator cuff surgery recovery timeline, week by week.\"\n- **Pain figures:** The page gives week-by-week pain scores. For example, \"Around week 9, the typical band sits at 3.5/10 (range 1.8-5.3).\" That fits your text's mention of \"pain figures checked.\"\n\n**What I couldn't check:** The search result didn't show the middle of your text. That includes the \"Steady Sign in\" menu text and the dates (\"pain figures checked 2026-08-10 · last reviewed 2026-06-05\"). Those look like menu and page-update details that search results often leave out. To be sure it's an exact match, open the page and look for those dates.\n\nOther sites have similar titles but don't match your text. For example, wrs.group has \"Rotator Cuff Surgery Recovery Timeline, Week by Week,\" but it doesn't mention Steady.",
+            "citedUrls": [
+              "https://growsteady.me/rotator-cuff-surgery-recovery-timeline"
+            ],
+            "retrievedUrls": [
+              "https://scoi.com/blog/rotator-cuff-surgery-recovery-time/",
+              "https://gahand.org/blog/rotator-cuff-surgery-recovery-tips",
+              "https://www.wrs.group/latest/rotator-cuff-surgery-recovery-timeline-week-by-week/",
+              "https://growsteady.me/rotator-cuff-surgery-recovery-timeline",
+              "https://normahealth.com.au/surgery-recovery-time/",
+              "https://nursebyyoursidenow.com/rotator-cuff-surgery-recovery-timeline-what-to-expect-week-by-week/",
+              "https://spectrumtherapynj.com/blogs/news/rotator-cuff-surgery-recovery-timeline-complete-guide",
+              "https://ortopediaonline.net/rotator-cuff-surgery-recovery-timeline/",
+              "https://surgicalrecoverysystems.com/what-to-expect-in-your-recovery-after-shoulder-rotator-cuff-repair-surgery/"
+            ],
+            "engineQueries": [
+              "\"Rotator cuff surgery recovery timeline\" Steady \"week by week\""
+            ],
+            "ok": true
+          }
+        },
+        {
+          "engine": "claude-search",
+          "model": "claude-opus-5-5",
+          "answer": {
+            "answerText": "That text matches the **Steady** website at growsteady.me, on its page **https://growsteady.me/rotator-cuff-surgery-recovery-timeline**.\n\n- **Page title:** The title is \"Rotator cuff surgery recovery timeline · Steady\", which matches the start of your quote.\n- **Main heading:** The page heading is \"Rotator cuff surgery recovery timeline, week by week.\", which matches the end of your quote.\n- **Content:** The page focuses on pain levels over time. For example, it says \"Around week 9, the typical band sits at 3.5/10 (range 1.8-5.3).\" That fits the \"pain figures checked\" note in your text.\n\nI couldn't confirm every word of the middle part from the search results. The \"Steady Sign in\" menu text and the \"pain figures checked 2026-08-10 · last reviewed 2026-06-05\" line didn't show up in the snippet I saw. Still, the title, heading and site name match exactly, so this is almost certainly the page. Several other sites, such as wrs.group and drjoecoory.com.au, have similar week-by-week rotator cuff articles, but none of them use the \"· Steady\" branding.",
+            "citedUrls": [
+              "https://growsteady.me/rotator-cuff-surgery-recovery-timeline"
+            ],
+            "retrievedUrls": [
+              "https://scoi.com/blog/rotator-cuff-surgery-recovery-time/",
+              "https://gahand.org/blog/rotator-cuff-surgery-recovery-tips",
+              "https://drjoecoory.com.au/insights/rotator-cuff-surgery-recovery-timeline/",
+              "https://www.wrs.group/latest/rotator-cuff-surgery-recovery-timeline-week-by-week/",
+              "https://growsteady.me/rotator-cuff-surgery-recovery-timeline",
+              "https://spectrumtherapynj.com/blogs/news/rotator-cuff-surgery-recovery-timeline-complete-guide",
+              "https://nursebyyoursidenow.com/rotator-cuff-surgery-recovery-timeline-what-to-expect-week-by-week/",
+              "https://ortopediaonline.net/rotator-cuff-surgery-recovery-timeline/",
+              "https://michaelsileomd.com/rotator-cuff-surgery-recovery-timeline-what-to-expect-at-each-stage/",
+              "https://onerehab.com/rotator-cuff-surgery-recovery/"
+            ],
+            "engineQueries": [
+              "\"Rotator cuff surgery recovery timeline\" Steady week by week"
+            ],
+            "ok": true
+          }
+        }
+      ]
+    },
+    {
+      "rung": {
+        "id": "R4_NATURAL",
+        "scope": "page",
+        "pageUrl": "https://growsteady.me/rotator-cuff-surgery-recovery-timeline",
+        "query": "how long does rotator cuff surgery recovery take"
+      },
+      "runs": [
+        {
+          "engine": "openai-search",
+          "model": "gpt-5.4",
+          "answer": {
+            "answerText": "Recovery after **rotator cuff surgery usually takes months, not weeks**. A common rough timeline is:\n\n- **4–6 weeks:** arm in a sling/immobilizer for protection ([my.clevelandclinic.org](https://my.clevelandclinic.org/services/rotator-cuff-injuries-treatment?utm_source=openai))\n- **After ~6 weeks:** physical therapy usually shifts toward restoring motion, then later strength ([newsnetwork.mayoclinic.org](https://newsnetwork.mayoclinic.org/discussion/mayo-clinic-qa-how-are-rotator-cuff-tears-treated/?_wpnonce=a627249527&exclude_posts=&filter_by=&limit=8&offset=8&streamType=linear_box&utm_source=openai))\n- **4–6 months:** many people feel substantially better or mostly recovered for everyday function ([hopkinsmedicine.org](https://www.hopkinsmedicine.org/health/treatment-tests-and-therapies/rotator-cuff-repair?utm_source=openai))\n- **6–12 months:** often needed for fuller recovery, especially for strength and higher-demand activity ([newsnetwork.mayoclinic.org](https://newsnetwork.mayoclinic.org/discussion/mayo-clinic-qa-how-are-rotator-cuff-tears-treated/?_wpnonce=a627249527&exclude_posts=&filter_by=&limit=8&offset=8&streamType=linear_box&utm_source=openai))\n- **Up to 18 months:** some patients continue improving this long after surgery ([my.clevelandclinic.org](https://my.clevelandclinic.org/services/rotator-cuff-injuries-treatment?utm_source=openai))\n\nA good simple answer is: **expect about 4–6 months for basic recovery, and 6–12 months for fuller recovery**.\n\nRecovery depends on:\n- size of the tear\n- tendon quality\n- whether it was a revision surgery\n- your age and general health\n- how consistently you do rehab ([hopkinsmedicine.org](https://www.hopkinsmedicine.org/health/treatment-tests-and-therapies/rotator-cuff-repair?utm_source=openai))\n\nIf you want, I can also give you a **week-by-week recovery timeline** or explain **when people can drive, work, sleep normally, or go back to the gym**.",
+            "citedUrls": [
+              "https://my.clevelandclinic.org/services/rotator-cuff-injuries-treatment?utm_source=openai",
+              "https://newsnetwork.mayoclinic.org/discussion/mayo-clinic-qa-how-are-rotator-cuff-tears-treated/?_wpnonce=a627249527&exclude_posts=&filter_by=&limit=8&offset=8&streamType=linear_box&utm_source=openai",
+              "https://www.hopkinsmedicine.org/health/treatment-tests-and-therapies/rotator-cuff-repair?utm_source=openai"
+            ],
+            "retrievedUrls": null,
+            "engineQueries": [
+              "rotator cuff surgery recovery time official ortho hospital patient guide"
+            ],
+            "ok": true
+          }
+        },
+        {
+          "engine": "openai-search",
+          "model": "gpt-5.4",
+          "answer": {
+            "answerText": "Rotator cuff surgery recovery usually takes **about 4 to 6 months for basic recovery**, but **full recovery can take 6 to 12 months**, and sometimes longer for large tears or more complex repairs. Mayo Clinic notes an **average overall recovery time of about 6 months**, while other orthopedic sources note that full recovery may extend to **up to 12–18 months** in some cases. ([sportsmedicine.mayoclinic.org](https://sportsmedicine.mayoclinic.org/news/rotator-cuff-injuries-and-surgery/?utm_source=openai))\n\nA rough timeline is:\n\n- **First 4–6 weeks:** arm is often in a **sling** to protect the repair. ([sportsmedicine.mayoclinic.org](https://sportsmedicine.mayoclinic.org/news/rotator-cuff-injuries-and-surgery/?utm_source=openai))\n- **Around 6–12 weeks:** gradual increase in motion, often starting with physical therapy and limited active use. Tendon healing itself can take **about 12 weeks**. ([ahn.org](https://www.ahn.org/content/dam/ahn/en/dmxahn/documents/services/orthopaedic/comprehensive-guide-to-recovery-from-rotator-cuff-surgery.pdf?utm_source=openai#page=4))\n- **Around 3–6 months:** many people regain much of their daily function and strength, though not fully normal yet. ([hss.edu](https://www.hss.edu/health-library/conditions-and-treatments/torn-rotator-cuff-surgery?utm_source=openai))\n- **6–12+ months:** continued strength/endurance improvement; heavy lifting, sports, or overhead work may take this long or longer. ([my.clevelandclinic.org](https://my.clevelandclinic.org/services/rotator-cuff-injuries-treatment?utm_source=openai))\n\nRecovery depends a lot on:\n- **size of the tear**\n- **type of surgery** and whether other procedures were done\n- **age and tissue quality**\n- **how consistent rehab is**\n- **whether your job involves lifting or overhead use** ([orthoinfo.org](https://www.orthoinfo.org/bodypart/shoulder/rotator-cuff-tears-surgical-treatment-options/?utm_source=openai))\n\nIf you mean **“when can I return to work?”**, a desk job may be possible sooner than manual labor, but that varies a lot by surgeon protocol.\n\nIf you want, I can give you a **week-by-week recovery timeline** or a **return-to-work estimate based on your job type**.",
+            "citedUrls": [
+              "https://sportsmedicine.mayoclinic.org/news/rotator-cuff-injuries-and-surgery/?utm_source=openai",
+              "https://www.ahn.org/content/dam/ahn/en/dmxahn/documents/services/orthopaedic/comprehensive-guide-to-recovery-from-rotator-cuff-surgery.pdf?utm_source=openai#page=4",
+              "https://www.hss.edu/health-library/conditions-and-treatments/torn-rotator-cuff-surgery?utm_source=openai",
+              "https://my.clevelandclinic.org/services/rotator-cuff-injuries-treatment?utm_source=openai",
+              "https://www.orthoinfo.org/bodypart/shoulder/rotator-cuff-tears-surgical-treatment-options/?utm_source=openai"
+            ],
+            "retrievedUrls": null,
+            "engineQueries": [
+              "rotator cuff surgery recovery timeline Mayo Clinic"
+            ],
+            "ok": true
+          }
+        },
+        {
+          "engine": "claude-search",
+          "model": "claude-opus-5-5",
+          "answer": {
+            "answerText": "Rotator cuff surgery recovery usually takes **about 4 to 6 months**. Getting all your strength back can take **6 to 12 months**, especially if the tear was large. According to HSS, small tears take about four months to fully recover and large tears about six. For severe, massive tears, a complete recovery can take anywhere from 6 to 12 months.\n\n**Typical timeline:**\n\n- **Weeks 0–6 (protection):** Your arm is in a sling, and you only do passive movement, where someone else moves the arm for you. This lets the tendon start healing to the bone. It takes six to eight weeks for the tendon to heal to the bone.\n- **Weeks 6–12 (movement):** You're out of the sling and start moving the arm yourself. The goal is to regain range of motion without putting load on the repair.\n- **Months 3–6 (strengthening):** Month three usually means light resistance bands and relearning good shoulder mechanics. Most people can return to most activities about 12 weeks after surgery, but vigorous sports may be off-limits for four to six months.\n- **Months 6–12+:** You return to sports and heavy activity. Your shoulder may keep improving after that. Strength and comfort often continue to get better for 18 to 24 months after surgery.\n\n**Going back to work** depends on your job:\n- Desk job: often within 1–2 weeks\n- Manual labor: 3–4 months\n- Heavy lifting: full clearance usually comes 6–10 months after surgery\n\n**Why it takes so long:** The surgeon reattaches the torn tendon to the bone with suture anchors, but the tendon takes months, not weeks, to grow back into the bone.\n\n**What can make it longer:** Larger tears, older tendons, and physically demanding work can all extend recovery. It also matters whether the surgery was on your dominant arm. Pain, stiffness, and discomfort at night are common for several months after the repair.\n\nYour surgeon and physical therapist will set your exact timeline based on your repair, so follow their rehab plan closely.",
+            "citedUrls": [
+              "https://www.hss.edu/health-library/conditions-and-treatments/torn-rotator-cuff-surgery",
+              "https://drmkchan.com/2026/07/21/rotator-cuff-surgery-recovery/",
+              "https://www.shaynekellyortho.com/rotator-cuff-repair-timeline",
+              "https://venturaortho.com/rotator-cuff-surgery-recovery-time-off-work/",
+              "https://gahand.org/blog/rotator-cuff-surgery-recovery-tips",
+              "https://ortopediaonline.net/rotator-cuff-surgery-recovery-timeline/"
+            ],
+            "retrievedUrls": [
+              "https://scoi.com/blog/rotator-cuff-surgery-recovery-time/",
+              "https://gahand.org/blog/rotator-cuff-surgery-recovery-tips",
+              "https://www.hss.edu/health-library/conditions-and-treatments/torn-rotator-cuff-surgery",
+              "https://venturaortho.com/rotator-cuff-surgery-recovery-time-off-work/",
+              "https://www.shaynekellyortho.com/rotator-cuff-repair-timeline",
+              "https://michaelsileomd.com/rotator-cuff-surgery-recovery-timeline-what-to-expect-at-each-stage/",
+              "https://drmkchan.com/2026/07/21/rotator-cuff-surgery-recovery/",
+              "https://ortopediaonline.net/rotator-cuff-surgery-recovery-timeline/",
+              "https://grad-programs.info.ncsu.edu/?p=7523",
+              "https://www.healthline.com/health/rotator-cuff-surgery-recovery-timeline"
+            ],
+            "engineQueries": [
+              "rotator cuff surgery recovery timeline"
+            ],
+            "ok": true
+          }
+        },
+        {
+          "engine": "claude-search",
+          "model": "claude-opus-5-5",
+          "answer": {
+            "answerText": "Full recovery from rotator cuff surgery usually takes **about 4 to 12 months**. The main thing that decides where you fall in that range is how big the tear was. For small tears, full recovery takes about four months, and for large tears, about six months. For severe, massive tears, a complete recovery can take anywhere from 6 to 12 months.\n\n**Typical timeline:**\n- **Weeks 0–6 (protection):** You wear a sling and only move the arm gently or with help. The rotator cuff muscles are not used to lift the arm during this time. Surgeons differ on how long the sling stays on. Hospital for Special Surgery says two to three weeks, but most sources say 4–6 weeks.\n- **Weeks 6–12 (motion):** You come out of the sling and start moving the arm on your own again, without putting load on the repair.\n- **Months 3–6 (strengthening):** Strengthening exercises usually start 8–12 weeks after surgery and build through the third and fourth months.\n- **Months 6–12 (full activity):** Noncontact sports are generally OK by 6 months. Strength can keep improving after that. One surgeon notes that strength and comfort often keep getting better for 18 to 24 months after surgery.\n\n**Going back to work:**\n- Desk job: often within 1–2 weeks, though some sources say 4–6 weeks\n- Manual labor: about 3–4 months\n- Heavy lifting: usually cleared at 6–10 months\n\n**Why it takes so long:** The surgery itself is short, but the tendon is reattached to the bone with anchors, and it takes months, not weeks, for the tendon to grow back into the bone.\n\n**What can make it longer:** Larger tears, older tendons, and physically demanding jobs. Recovery can also take longer if the surgery was on your dominant arm. It's common to have pain, stiffness, and discomfort at night for several months afterward.\n\nYour surgeon and physical therapist will set your exact timeline based on your repair, so follow their rehab plan.",
+            "citedUrls": [
+              "https://www.hss.edu/health-library/conditions-and-treatments/torn-rotator-cuff-surgery",
+              "https://michaelsileomd.com/rotator-cuff-surgery-recovery-timeline-what-to-expect-at-each-stage/",
+              "https://drmkchan.com/2026/07/21/rotator-cuff-surgery-recovery/",
+              "https://www.healthline.com/health/rotator-cuff-surgery-recovery-timeline",
+              "https://www.shaynekellyortho.com/rotator-cuff-repair-timeline",
+              "https://venturaortho.com/rotator-cuff-surgery-recovery-time-off-work/",
+              "https://gahand.org/blog/rotator-cuff-surgery-recovery-tips",
+              "https://ortopediaonline.net/rotator-cuff-surgery-recovery-timeline/"
+            ],
+            "retrievedUrls": [
+              "https://scoi.com/blog/rotator-cuff-surgery-recovery-time/",
+              "https://gahand.org/blog/rotator-cuff-surgery-recovery-tips",
+              "https://www.hss.edu/health-library/conditions-and-treatments/torn-rotator-cuff-surgery",
+              "https://venturaortho.com/rotator-cuff-surgery-recovery-time-off-work/",
+              "https://www.shaynekellyortho.com/rotator-cuff-repair-timeline",
+              "https://michaelsileomd.com/rotator-cuff-surgery-recovery-timeline-what-to-expect-at-each-stage/",
+              "https://drmkchan.com/2026/07/21/rotator-cuff-surgery-recovery/",
+              "https://ortopediaonline.net/rotator-cuff-surgery-recovery-timeline/",
+              "https://grad-programs.info.ncsu.edu/?p=7523",
+              "https://www.healthline.com/health/rotator-cuff-surgery-recovery-timeline"
+            ],
+            "engineQueries": [
+              "rotator cuff surgery recovery timeline"
+            ],
+            "ok": true
+          }
+        }
+      ]
+    }
+  ]
+}
